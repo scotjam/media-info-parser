@@ -1,0 +1,131 @@
+General
+Nom complet                              : sample.mkv
+Format                                   : Matroska
+Versió format                            : Version 4
+Mida de l'arxiu                          : 96,6 KiB
+Durada                                   : 2 s 23 ms
+Velocitat bits general                   : 391 kb/s
+Fotogrames per segon                     : 24,000 FPS
+Aplicació                                : Lavf
+Llibreria d'escriptura                   : Lavf
+ErrorDetectionType                       : Per level 1
+
+Vídeo
+ID                                       : 1
+Format                                   : AVC
+Format/Info                              : Advanced Video Codec
+Perfil format                            : High 4:4:4 Predictive@L1.3
+Ajustos del perfil                       : 1 Ref Frames
+Ajustos del perfil, CABAC                : No
+Ajustos del perfil, RefFrames            : 1 fotograma
+ID còdec                                 : V_MPEG4/ISO/AVC
+Durada                                   : 2 s 0 ms
+Amplada                                  : 320 píxels
+Alçada                                   : 240 píxels
+Relació d'aspecte                        : 4:3
+Mode fotogrames per segon                : Constant
+Fotogrames per segon                     : 24,000 FPS
+Submostreig croma                        : 4:4:4
+Profunditat de bits                      : 8 bits
+Tipus d'escaneig                         : Progressiu
+Llibreria d'escriptura                   : x264 core 165 r3223 0480cb0
+Ajustos de codificació                   : cabac=0 / ref=1 / deblock=0:0:0 / analyse=0:0 / me=dia / subme=0 / psy=1 / psy_rd=1.00:0.00 / mixed_ref=0 / me_range=16 / chroma_me=1 / trellis=0 / 8x8dct=0 / cqm=0 / deadzone=21,11 / fast_pskip=1 / chroma_qp_offset=6 / threads=7 / lookahead_threads=1 / sliced_threads=0 / nr=0 / decimate=1 / interlaced=0 / bluray_compat=0 / constrained_intra=0 / bframes=0 / weightp=0 / keyint=250 / keyint_min=24 / scenecut=0 / intra_refresh=0 / rc=crf / mbtree=0 / crf=23.0 / qcomp=0.60 / qpmin=0 / qpmax=69 / qpstep=4 / ip_ratio=1.40 / aq=0
+Predeterminat                            : No
+Forçat                                   : No
+Gamma de color                           : Limited
+
+Àudio #1
+ID                                       : 2
+Format                                   : AAC LC
+Format/Info                              : Advanced Audio Codec Low Complexity
+ID còdec                                 : A_AAC-2
+Durada                                   : 2 s 23 ms
+Canal(s)                                 : 1 canal
+Disposició dels canals                   : M
+Freqüència de mostreig                   : 44,1 kHz
+Fotogrames per segon                     : 43,066 FPS (1024 SPF)
+Mode compressió                          : Amb pèrdua
+Títol                                    : Main
+Llibreria d'escriptura                   : Lavc aac
+Idioma                                   : Anglès
+Predeterminat                            : Sí
+Forçat                                   : No
+
+Àudio #2
+ID                                       : 3
+Format                                   : AAC LC
+Format/Info                              : Advanced Audio Codec Low Complexity
+ID còdec                                 : A_AAC-2
+Durada                                   : 2 s 23 ms
+Canal(s)                                 : 1 canal
+Disposició dels canals                   : M
+Freqüència de mostreig                   : 44,1 kHz
+Fotogrames per segon                     : 43,066 FPS (1024 SPF)
+Mode compressió                          : Amb pèrdua
+Llibreria d'escriptura                   : Lavc aac
+Idioma                                   : Portuguès (BR)
+Predeterminat                            : No
+Forçat                                   : No
+
+Àudio #3
+ID                                       : 4
+Format                                   : AAC LC
+Format/Info                              : Advanced Audio Codec Low Complexity
+ID còdec                                 : A_AAC-2
+Durada                                   : 2 s 23 ms
+Canal(s)                                 : 1 canal
+Disposició dels canals                   : M
+Freqüència de mostreig                   : 44,1 kHz
+Fotogrames per segon                     : 43,066 FPS (1024 SPF)
+Mode compressió                          : Amb pèrdua
+Títol                                    : Commentary
+Llibreria d'escriptura                   : Lavc aac
+Idioma                                   : Castellà (Amèrica Llatina)
+Predeterminat                            : No
+Forçat                                   : No
+
+Text #1
+ID                                       : 5
+Format                                   : UTF-8
+ID còdec                                 : S_TEXT/UTF8
+ID còdec/Info                            : UTF-8 Plain Text
+Durada                                   : 1 s 0 ms
+Llibreria d'escriptura                   : Lavc srt
+Idioma                                   : Francès
+Predeterminat                            : No
+Forçat                                   : Sí
+
+Text #2
+ID                                       : 6
+Format                                   : UTF-8
+ID còdec                                 : S_TEXT/UTF8
+ID còdec/Info                            : UTF-8 Plain Text
+Durada                                   : 1 s 0 ms
+Llibreria d'escriptura                   : Lavc srt
+Idioma                                   : Holandès (BE)
+Predeterminat                            : No
+Forçat                                   : No
+
+Text #3
+ID                                       : 7
+Format                                   : UTF-8
+ID còdec                                 : S_TEXT/UTF8
+ID còdec/Info                            : UTF-8 Plain Text
+Durada                                   : 1 s 0 ms
+Llibreria d'escriptura                   : Lavc srt
+Idioma                                   : Xinès (Taiwan)
+Predeterminat                            : No
+Forçat                                   : No
+
+Text #4
+ID                                       : 8
+Format                                   : UTF-8
+ID còdec                                 : S_TEXT/UTF8
+ID còdec/Info                            : UTF-8 Plain Text
+Durada                                   : 1 s 0 ms
+Llibreria d'escriptura                   : Lavc srt
+Idioma                                   : Suahili
+Predeterminat                            : No
+Forçat                                   : No
+
+

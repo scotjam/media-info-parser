@@ -1,0 +1,131 @@
+Općenito
+Potpuni naziv                            : sample.mkv
+Oblik datoteke                           : Matroska
+Inačica oblika datoteke                  : Version 4
+Veličina datoteke                        : 96,6 KiB
+Trajanje                                 : 2 s 23 ms
+Ukupni protok podataka                   : 391 kb/s
+Protok sličica                           : 24,000 FPS
+Kodirajući program                       : Lavf
+Kodirano pomoću knjižnice                : Lavf
+ErrorDetectionType                       : Per level 1
+
+Video
+ID                                       : 1
+Oblik datoteke                           : AVC
+Oblik datoteke/Informacija               : Advanced Video Codec
+Profil oblika datoteke                   : High 4:4:4 Predictive@L1.3
+Postavke oblika datoteke                 : 1 Ref Frames
+Postavke oblika datoteke za CABAC        : Ne
+Postavke oblika datoteke za RefFrames    : 1 sličica
+ID kôdeka                                : V_MPEG4/ISO/AVC
+Trajanje                                 : 2 s 0 ms
+Širina                                   : 320 piksela
+Visina                                   : 240 piksela
+Omjer slike                              : 4:3
+Način protoka sličica                    : Ustaljeno
+Protok sličica                           : 24,000 FPS
+Poduzorkovanje krominancije              : 4:4:4
+Dubina bita                              : 8 bitova
+Vrsta pregledavanja                      : Progresivno
+Kodirano pomoću knjižnice                : x264 core 165 r3223 0480cb0
+Postavke kodiranja                       : cabac=0 / ref=1 / deblock=0:0:0 / analyse=0:0 / me=dia / subme=0 / psy=1 / psy_rd=1.00:0.00 / mixed_ref=0 / me_range=16 / chroma_me=1 / trellis=0 / 8x8dct=0 / cqm=0 / deadzone=21,11 / fast_pskip=1 / chroma_qp_offset=6 / threads=7 / lookahead_threads=1 / sliced_threads=0 / nr=0 / decimate=1 / interlaced=0 / bluray_compat=0 / constrained_intra=0 / bframes=0 / weightp=0 / keyint=250 / keyint_min=24 / scenecut=0 / intra_refresh=0 / rc=crf / mbtree=0 / crf=23.0 / qcomp=0.60 / qpmin=0 / qpmax=69 / qpstep=4 / ip_ratio=1.40 / aq=0
+Polazno                                  : Ne
+Prisilno                                 : Ne
+Raspon boja                              : Limited
+
+Audio #1
+ID                                       : 2
+Oblik datoteke                           : AAC LC
+Oblik datoteke/Informacija               : Advanced Audio Codec Low Complexity
+ID kôdeka                                : A_AAC-2
+Trajanje                                 : 2 s 23 ms
+Kanali                                   : 1 kanal
+Raspored kanala                          : M
+Učestalost uzorkovanja                   : 44,1 kHz
+Protok sličica                           : 43,066 FPS (1024 SPF)
+Način sažimanja                          : S gubicima
+Naslov                                   : Main
+Kodirano pomoću knjižnice                : Lavc aac
+Jezik                                    : Engleski
+Polazno                                  : Da
+Prisilno                                 : Ne
+
+Audio #2
+ID                                       : 3
+Oblik datoteke                           : AAC LC
+Oblik datoteke/Informacija               : Advanced Audio Codec Low Complexity
+ID kôdeka                                : A_AAC-2
+Trajanje                                 : 2 s 23 ms
+Kanali                                   : 1 kanal
+Raspored kanala                          : M
+Učestalost uzorkovanja                   : 44,1 kHz
+Protok sličica                           : 43,066 FPS (1024 SPF)
+Način sažimanja                          : S gubicima
+Kodirano pomoću knjižnice                : Lavc aac
+Jezik                                    : Portugalski (BR)
+Polazno                                  : Ne
+Prisilno                                 : Ne
+
+Audio #3
+ID                                       : 4
+Oblik datoteke                           : AAC LC
+Oblik datoteke/Informacija               : Advanced Audio Codec Low Complexity
+ID kôdeka                                : A_AAC-2
+Trajanje                                 : 2 s 23 ms
+Kanali                                   : 1 kanal
+Raspored kanala                          : M
+Učestalost uzorkovanja                   : 44,1 kHz
+Protok sličica                           : 43,066 FPS (1024 SPF)
+Način sažimanja                          : S gubicima
+Naslov                                   : Commentary
+Kodirano pomoću knjižnice                : Lavc aac
+Jezik                                    : Španjolski (Latinska Amerika)
+Polazno                                  : Ne
+Prisilno                                 : Ne
+
+Tekst #1
+ID                                       : 5
+Oblik datoteke                           : UTF-8
+ID kôdeka                                : S_TEXT/UTF8
+ID kôdeka/Informacija                    : UTF-8 Plain Text
+Trajanje                                 : 1 s 0 ms
+Kodirano pomoću knjižnice                : Lavc srt
+Jezik                                    : Francuski
+Polazno                                  : Ne
+Prisilno                                 : Da
+
+Tekst #2
+ID                                       : 6
+Oblik datoteke                           : UTF-8
+ID kôdeka                                : S_TEXT/UTF8
+ID kôdeka/Informacija                    : UTF-8 Plain Text
+Trajanje                                 : 1 s 0 ms
+Kodirano pomoću knjižnice                : Lavc srt
+Jezik                                    : Nizozemski (BE)
+Polazno                                  : Ne
+Prisilno                                 : Ne
+
+Tekst #3
+ID                                       : 7
+Oblik datoteke                           : UTF-8
+ID kôdeka                                : S_TEXT/UTF8
+ID kôdeka/Informacija                    : UTF-8 Plain Text
+Trajanje                                 : 1 s 0 ms
+Kodirano pomoću knjižnice                : Lavc srt
+Jezik                                    : Kineski (Taiwan)
+Polazno                                  : Ne
+Prisilno                                 : Ne
+
+Tekst #4
+ID                                       : 8
+Oblik datoteke                           : UTF-8
+ID kôdeka                                : S_TEXT/UTF8
+ID kôdeka/Informacija                    : UTF-8 Plain Text
+Trajanje                                 : 1 s 0 ms
+Kodirano pomoću knjižnice                : Lavc srt
+Jezik                                    : Svahili
+Polazno                                  : Ne
+Prisilno                                 : Ne
+
+

@@ -1,0 +1,131 @@
+Général
+Nom complet                              : sample.mkv
+Format                                   : Matroska
+Format, Version                          : Version 4
+Taille du fichier                        : 96,6 Kio
+Durée                                    : 2 s 23 ms
+Débit global                             : 391 kb/s
+Débit im/s                               : 24,000 im/s
+Application utilisée                     : Lavf
+Bibliothèque utilisée                    : Lavf
+ErrorDetectionType                       : Per level 1
+
+Vidéo
+ID                                       : 1
+Format                                   : AVC
+Format/Infos                             : Advanced Video Codec
+Format, Profil                           : High 4:4:4 Predictive@L1.3
+Paramètres du format                     : 1 Ref Frames
+Paramètres du format, CABAC              : Non
+Paramètres du format, Images de référenc : 1 image
+Identifiant du codec                     : V_MPEG4/ISO/AVC
+Durée                                    : 2 s 0 ms
+Largeur                                  : 320 pixels
+Hauteur                                  : 240 pixels
+Facteur de forme l/h                     : 4/3
+Type de débit im/s                       : Débit im/s constant
+Débit im/s                               : 24,000 im/s
+Sous-échantillonnage de la chrominance   : 4:4:4
+Profondeur binaire                       : 8 bits
+Type de balayage                         : Progressif
+Bibliothèque utilisée                    : x264 core 165 r3223 0480cb0
+Paramètres d'encodage                    : cabac=0 / ref=1 / deblock=0:0:0 / analyse=0:0 / me=dia / subme=0 / psy=1 / psy_rd=1.00:0.00 / mixed_ref=0 / me_range=16 / chroma_me=1 / trellis=0 / 8x8dct=0 / cqm=0 / deadzone=21,11 / fast_pskip=1 / chroma_qp_offset=6 / threads=7 / lookahead_threads=1 / sliced_threads=0 / nr=0 / decimate=1 / interlaced=0 / bluray_compat=0 / constrained_intra=0 / bframes=0 / weightp=0 / keyint=250 / keyint_min=24 / scenecut=0 / intra_refresh=0 / rc=crf / mbtree=0 / crf=23.0 / qcomp=0.60 / qpmin=0 / qpmax=69 / qpstep=4 / ip_ratio=1.40 / aq=0
+Par défaut                               : Non
+Mode forcé                               : Non
+Gamme de couleurs                        : Limited
+
+Audio #1
+ID                                       : 2
+Format                                   : AAC LC
+Format/Infos                             : Advanced Audio Codec Low Complexity
+Identifiant du codec                     : A_AAC-2
+Durée                                    : 2 s 23 ms
+Canal(aux)                               : 1 canal
+Agencement des canaux                    : M
+Échantillonnage                          : 44,1 kHz
+Débit im/s                               : 43,066 im/s (1024 SPF)
+Mode de compression                      : Avec perte
+Titre                                    : Main
+Bibliothèque utilisée                    : Lavc aac
+Langue                                   : Anglais
+Par défaut                               : Oui
+Mode forcé                               : Non
+
+Audio #2
+ID                                       : 3
+Format                                   : AAC LC
+Format/Infos                             : Advanced Audio Codec Low Complexity
+Identifiant du codec                     : A_AAC-2
+Durée                                    : 2 s 23 ms
+Canal(aux)                               : 1 canal
+Agencement des canaux                    : M
+Échantillonnage                          : 44,1 kHz
+Débit im/s                               : 43,066 im/s (1024 SPF)
+Mode de compression                      : Avec perte
+Bibliothèque utilisée                    : Lavc aac
+Langue                                   : Portugais (BR)
+Par défaut                               : Non
+Mode forcé                               : Non
+
+Audio #3
+ID                                       : 4
+Format                                   : AAC LC
+Format/Infos                             : Advanced Audio Codec Low Complexity
+Identifiant du codec                     : A_AAC-2
+Durée                                    : 2 s 23 ms
+Canal(aux)                               : 1 canal
+Agencement des canaux                    : M
+Échantillonnage                          : 44,1 kHz
+Débit im/s                               : 43,066 im/s (1024 SPF)
+Mode de compression                      : Avec perte
+Titre                                    : Commentary
+Bibliothèque utilisée                    : Lavc aac
+Langue                                   : Espagnol (Amérique latine)
+Par défaut                               : Non
+Mode forcé                               : Non
+
+Texte #1
+ID                                       : 5
+Format                                   : UTF-8
+Identifiant du codec                     : S_TEXT/UTF8
+Identifiant du codec/Infos               : UTF-8 Plain Text
+Durée                                    : 1 s 0 ms
+Bibliothèque utilisée                    : Lavc srt
+Langue                                   : Français
+Par défaut                               : Non
+Mode forcé                               : Oui
+
+Texte #2
+ID                                       : 6
+Format                                   : UTF-8
+Identifiant du codec                     : S_TEXT/UTF8
+Identifiant du codec/Infos               : UTF-8 Plain Text
+Durée                                    : 1 s 0 ms
+Bibliothèque utilisée                    : Lavc srt
+Langue                                   : Néerlandais (BE)
+Par défaut                               : Non
+Mode forcé                               : Non
+
+Texte #3
+ID                                       : 7
+Format                                   : UTF-8
+Identifiant du codec                     : S_TEXT/UTF8
+Identifiant du codec/Infos               : UTF-8 Plain Text
+Durée                                    : 1 s 0 ms
+Bibliothèque utilisée                    : Lavc srt
+Langue                                   : Chinois (Taiwan)
+Par défaut                               : Non
+Mode forcé                               : Non
+
+Texte #4
+ID                                       : 8
+Format                                   : UTF-8
+Identifiant du codec                     : S_TEXT/UTF8
+Identifiant du codec/Infos               : UTF-8 Plain Text
+Durée                                    : 1 s 0 ms
+Bibliothèque utilisée                    : Lavc srt
+Langue                                   : Swahili
+Par défaut                               : Non
+Mode forcé                               : Non
+
+

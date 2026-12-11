@@ -1,0 +1,131 @@
+Generale
+Nome completo                           : sample.mkv
+Formato                                 : Matroska
+Versione formato                        : Version 4
+Dimensione file                         : 96,6 KiB
+Durata                                  : 2 s 23 ms
+Bitrate totale                          : 391 kb/s
+Frequenza fotogrammi                    : 24,000 fps
+Creato con                              : Lavf
+Compressore                             : Lavf
+ErrorDetectionType                      : Per level 1
+
+Video
+ID                                      : 1
+Formato                                 : AVC
+Formato/Informazioni                    : Advanced Video Codec
+Profilo formato                         : High 4:4:4 Predictive@L1.3
+Impostazioni formato                    : 1 Ref Frames
+Impostazioni formato, CABAC             : No
+Impostazioni formato, fotogrammi di rife: 1 frame
+ID codec                                : V_MPEG4/ISO/AVC
+Durata                                  : 2 s 0 ms
+Larghezza                               : 320 pixel
+Altezza                                 : 240 pixel
+Rapporto aspetto visualizzazione        : 4:3
+Modalità frame rate                     : Costante
+Frequenza fotogrammi                    : 24,000 fps
+Sottocampionamento croma                : 4:4:4
+Profondità bit                          : 8 bit
+Tipo scansione                          : Progressivo
+Compressore                             : x264 core 165 r3223 0480cb0
+Impostazioni compressione               : cabac=0 / ref=1 / deblock=0:0:0 / analyse=0:0 / me=dia / subme=0 / psy=1 / psy_rd=1.00:0.00 / mixed_ref=0 / me_range=16 / chroma_me=1 / trellis=0 / 8x8dct=0 / cqm=0 / deadzone=21,11 / fast_pskip=1 / chroma_qp_offset=6 / threads=7 / lookahead_threads=1 / sliced_threads=0 / nr=0 / decimate=1 / interlaced=0 / bluray_compat=0 / constrained_intra=0 / bframes=0 / weightp=0 / keyint=250 / keyint_min=24 / scenecut=0 / intra_refresh=0 / rc=crf / mbtree=0 / crf=23.0 / qcomp=0.60 / qpmin=0 / qpmax=69 / qpstep=4 / ip_ratio=1.40 / aq=0
+Predefinito                             : No
+Forzato                                 : No
+Intervallo colore                       : Limited
+
+Audio #1
+ID                                      : 2
+Formato                                 : AAC LC
+Formato/Informazioni                    : Advanced Audio Codec Low Complexity
+ID codec                                : A_AAC-2
+Durata                                  : 2 s 23 ms
+Canali                                  : 1 canale
+Layout canale                           : M
+Frequenza campionamento                 : 44,1 kHz
+Frequenza fotogrammi                    : 43,066 fps (1024 SPF)
+Modo compressione                       : Con perdita
+Titolo                                  : Main
+Compressore                             : Lavc aac
+Lingua                                  : Inglese
+Predefinito                             : Sì
+Forzato                                 : No
+
+Audio #2
+ID                                      : 3
+Formato                                 : AAC LC
+Formato/Informazioni                    : Advanced Audio Codec Low Complexity
+ID codec                                : A_AAC-2
+Durata                                  : 2 s 23 ms
+Canali                                  : 1 canale
+Layout canale                           : M
+Frequenza campionamento                 : 44,1 kHz
+Frequenza fotogrammi                    : 43,066 fps (1024 SPF)
+Modo compressione                       : Con perdita
+Compressore                             : Lavc aac
+Lingua                                  : Portoghese (BR)
+Predefinito                             : No
+Forzato                                 : No
+
+Audio #3
+ID                                      : 4
+Formato                                 : AAC LC
+Formato/Informazioni                    : Advanced Audio Codec Low Complexity
+ID codec                                : A_AAC-2
+Durata                                  : 2 s 23 ms
+Canali                                  : 1 canale
+Layout canale                           : M
+Frequenza campionamento                 : 44,1 kHz
+Frequenza fotogrammi                    : 43,066 fps (1024 SPF)
+Modo compressione                       : Con perdita
+Titolo                                  : Commentary
+Compressore                             : Lavc aac
+Lingua                                  : Spagnolo (America Latina)
+Predefinito                             : No
+Forzato                                 : No
+
+Testo #1
+ID                                      : 5
+Formato                                 : UTF-8
+ID codec                                : S_TEXT/UTF8
+ID codec/Informazioni                   : UTF-8 Plain Text
+Durata                                  : 1 s 0 ms
+Compressore                             : Lavc srt
+Lingua                                  : Francese
+Predefinito                             : No
+Forzato                                 : Sì
+
+Testo #2
+ID                                      : 6
+Formato                                 : UTF-8
+ID codec                                : S_TEXT/UTF8
+ID codec/Informazioni                   : UTF-8 Plain Text
+Durata                                  : 1 s 0 ms
+Compressore                             : Lavc srt
+Lingua                                  : Olandese (BE)
+Predefinito                             : No
+Forzato                                 : No
+
+Testo #3
+ID                                      : 7
+Formato                                 : UTF-8
+ID codec                                : S_TEXT/UTF8
+ID codec/Informazioni                   : UTF-8 Plain Text
+Durata                                  : 1 s 0 ms
+Compressore                             : Lavc srt
+Lingua                                  : Cinese (Taiwan)
+Predefinito                             : No
+Forzato                                 : No
+
+Testo #4
+ID                                      : 8
+Formato                                 : UTF-8
+ID codec                                : S_TEXT/UTF8
+ID codec/Informazioni                   : UTF-8 Plain Text
+Durata                                  : 1 s 0 ms
+Compressore                             : Lavc srt
+Lingua                                  : Swahili
+Predefinito                             : No
+Forzato                                 : No
+
+

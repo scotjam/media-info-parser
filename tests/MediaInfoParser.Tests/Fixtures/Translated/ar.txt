@@ -1,0 +1,131 @@
+عام
+الاسم الكامل                             : sample.mkv
+شكل                                      : Matroska
+نسخة الشكل                               : Version 4
+حجم الملف                                : 96.6 كيبي بايت
+مدة                                      : 2 s 23 ms
+متوسط الصبيب العام                       : 391 كيلوبت في الثانية
+عدد الصور في الثانية                     : 24.000 لقطة في الثانية
+برنامج التحرير                           : Lavf
+المكتبة (Library) المستعملة              : Lavf
+ErrorDetectionType                       : Per level 1
+
+فيديو
+المعرف                                   : 1
+شكل                                      : AVC
+شكل/معلومات                              : Advanced Video Codec
+بروفايل الشكل                            : High 4:4:4 Predictive@L1.3
+إعدادات الشكل                            : 1 Ref Frames
+إعدادات الشكل، CABAC                     : لا
+إعدادات الشكل، RefFrames                 : 1 لقطة
+تعريف الترميز                            : V_MPEG4/ISO/AVC
+مدة                                      : 2 s 0 ms
+العرض                                    : 320 بكسل
+ارتفاع                                   : 240 بكسل
+عرض حجم الشاشة                           : 4:3
+نمط الصور/ثانية                          : ثابت
+عدد الصور في الثانية                     : 24.000 لقطة في الثانية
+الاختزال الشروما                         : 4:4:4
+عمق الألوان                              : 8 بت
+نوع التفحص                               : تصاعدي
+المكتبة (Library) المستعملة              : x264 core 165 r3223 0480cb0
+إعدادات الترميز (Encoding)               : cabac=0 / ref=1 / deblock=0:0:0 / analyse=0:0 / me=dia / subme=0 / psy=1 / psy_rd=1.00:0.00 / mixed_ref=0 / me_range=16 / chroma_me=1 / trellis=0 / 8x8dct=0 / cqm=0 / deadzone=21,11 / fast_pskip=1 / chroma_qp_offset=6 / threads=7 / lookahead_threads=1 / sliced_threads=0 / nr=0 / decimate=1 / interlaced=0 / bluray_compat=0 / constrained_intra=0 / bframes=0 / weightp=0 / keyint=250 / keyint_min=24 / scenecut=0 / intra_refresh=0 / rc=crf / mbtree=0 / crf=23.0 / qcomp=0.60 / qpmin=0 / qpmax=69 / qpstep=4 / ip_ratio=1.40 / aq=0
+افتراضي                                  : لا
+إجباري                                   : لا
+نطاق الألوان                             : Limited
+
+صوت #1
+المعرف                                   : 2
+شكل                                      : AAC LC
+شكل/معلومات                              : Advanced Audio Codec Low Complexity
+تعريف الترميز                            : A_AAC-2
+مدة                                      : 2 s 23 ms
+قناة                                     : 1 قناة
+تخطيط القنوات                            : M
+أخذ العينات                              : 44.1 كيلوهرتز
+عدد الصور في الثانية                     : 43.066 لقطة في الثانية (1024 SPF)
+نمط الضغط                                : مع فقد
+عنوان                                    : Main
+المكتبة (Library) المستعملة              : Lavc aac
+لغة                                      : الإنجليزية
+افتراضي                                  : نعم
+إجباري                                   : لا
+
+صوت #2
+المعرف                                   : 3
+شكل                                      : AAC LC
+شكل/معلومات                              : Advanced Audio Codec Low Complexity
+تعريف الترميز                            : A_AAC-2
+مدة                                      : 2 s 23 ms
+قناة                                     : 1 قناة
+تخطيط القنوات                            : M
+أخذ العينات                              : 44.1 كيلوهرتز
+عدد الصور في الثانية                     : 43.066 لقطة في الثانية (1024 SPF)
+نمط الضغط                                : مع فقد
+المكتبة (Library) المستعملة              : Lavc aac
+لغة                                      : Português (BR)
+افتراضي                                  : لا
+إجباري                                   : لا
+
+صوت #3
+المعرف                                   : 4
+شكل                                      : AAC LC
+شكل/معلومات                              : Advanced Audio Codec Low Complexity
+تعريف الترميز                            : A_AAC-2
+مدة                                      : 2 s 23 ms
+قناة                                     : 1 قناة
+تخطيط القنوات                            : M
+أخذ العينات                              : 44.1 كيلوهرتز
+عدد الصور في الثانية                     : 43.066 لقطة في الثانية (1024 SPF)
+نمط الضغط                                : مع فقد
+عنوان                                    : Commentary
+المكتبة (Library) المستعملة              : Lavc aac
+لغة                                      : الإسبانية (أمريكا اللاتينية)
+افتراضي                                  : لا
+إجباري                                   : لا
+
+نص #1
+المعرف                                   : 5
+شكل                                      : UTF-8
+تعريف الترميز                            : S_TEXT/UTF8
+تعريف الترميز/معلومات                    : UTF-8 Plain Text
+مدة                                      : 1 s 0 ms
+المكتبة (Library) المستعملة              : Lavc srt
+لغة                                      : Français
+افتراضي                                  : لا
+إجباري                                   : نعم
+
+نص #2
+المعرف                                   : 6
+شكل                                      : UTF-8
+تعريف الترميز                            : S_TEXT/UTF8
+تعريف الترميز/معلومات                    : UTF-8 Plain Text
+مدة                                      : 1 s 0 ms
+المكتبة (Library) المستعملة              : Lavc srt
+لغة                                      : الهولندية (BE)
+افتراضي                                  : لا
+إجباري                                   : لا
+
+نص #3
+المعرف                                   : 7
+شكل                                      : UTF-8
+تعريف الترميز                            : S_TEXT/UTF8
+تعريف الترميز/معلومات                    : UTF-8 Plain Text
+مدة                                      : 1 s 0 ms
+المكتبة (Library) المستعملة              : Lavc srt
+لغة                                      : الصينية (تايوان)
+افتراضي                                  : لا
+إجباري                                   : لا
+
+نص #4
+المعرف                                   : 8
+شكل                                      : UTF-8
+تعريف الترميز                            : S_TEXT/UTF8
+تعريف الترميز/معلومات                    : UTF-8 Plain Text
+مدة                                      : 1 s 0 ms
+المكتبة (Library) المستعملة              : Lavc srt
+لغة                                      : السواحيلية
+افتراضي                                  : لا
+إجباري                                   : لا
+
+

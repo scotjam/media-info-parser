@@ -1,0 +1,131 @@
+Genel
+Tam ad                                   : sample.mkv
+Biçim                                    : Matroska
+Biçim sürümü                             : Version 4
+Dosya boyutu                             : 96.6 KiB
+Süre                                     : 2 sn 23 ms
+Kapsamlı bit oranı                       : 391 kb/s
+Kare hızı                                : 24.000 FPS
+Yazma uygulaması                         : Lavf
+Yazma kütüphanesi                        : Lavf
+ErrorDetectionType                       : Per level 1
+
+Görüntü
+ID                                       : 1
+Biçim                                    : AVC
+Biçim/Bilgi                              : Advanced Video Codec
+Biçim profili                            : High 4:4:4 Predictive@L1.3
+Biçim ayarları                           : 1 Ref Frames
+Biçim ayarları, CABAC                    : Hayır
+Biçim ayarları, RefFrames                : 1 kare
+Kodek Kimliği                            : V_MPEG4/ISO/AVC
+Süre                                     : 2 sn 0 ms
+Genişlik                                 : 320 piksel
+Yükseklik                                : 240 piksel
+Görüntü en-boy oranı                     : 4:3
+Kare hızı modu                           : Sabit
+Kare hızı                                : 24.000 FPS
+Kroma altörnekleme                       : 4:4:4
+Bit derinliği                            : 8 bit
+Tarama türü                              : Aşamalı
+Yazma kütüphanesi                        : x264 core 165 r3223 0480cb0
+Kodlama ayarları                         : cabac=0 / ref=1 / deblock=0:0:0 / analyse=0:0 / me=dia / subme=0 / psy=1 / psy_rd=1.00:0.00 / mixed_ref=0 / me_range=16 / chroma_me=1 / trellis=0 / 8x8dct=0 / cqm=0 / deadzone=21,11 / fast_pskip=1 / chroma_qp_offset=6 / threads=7 / lookahead_threads=1 / sliced_threads=0 / nr=0 / decimate=1 / interlaced=0 / bluray_compat=0 / constrained_intra=0 / bframes=0 / weightp=0 / keyint=250 / keyint_min=24 / scenecut=0 / intra_refresh=0 / rc=crf / mbtree=0 / crf=23.0 / qcomp=0.60 / qpmin=0 / qpmax=69 / qpstep=4 / ip_ratio=1.40 / aq=0
+Varsayılan                               : Hayır
+Zorunlu                                  : Hayır
+Renk aralığı                             : Limited
+
+Ses #1
+ID                                       : 2
+Biçim                                    : AAC LC
+Biçim/Bilgi                              : Advanced Audio Codec Low Complexity
+Kodek Kimliği                            : A_AAC-2
+Süre                                     : 2 sn 23 ms
+Kanal                                    : 1 kanal
+Kanal düzeni                             : M
+Örnekleme hızı                           : 44.1 kHz
+Kare hızı                                : 43.066 FPS (1024 SPF)
+Sıkıştırma modu                          : Kayıplı
+Başlık                                   : Main
+Yazma kütüphanesi                        : Lavc aac
+Dil                                      : İngilizce
+Varsayılan                               : Evet
+Zorunlu                                  : Hayır
+
+Ses #2
+ID                                       : 3
+Biçim                                    : AAC LC
+Biçim/Bilgi                              : Advanced Audio Codec Low Complexity
+Kodek Kimliği                            : A_AAC-2
+Süre                                     : 2 sn 23 ms
+Kanal                                    : 1 kanal
+Kanal düzeni                             : M
+Örnekleme hızı                           : 44.1 kHz
+Kare hızı                                : 43.066 FPS (1024 SPF)
+Sıkıştırma modu                          : Kayıplı
+Yazma kütüphanesi                        : Lavc aac
+Dil                                      : Portekizce (BR)
+Varsayılan                               : Hayır
+Zorunlu                                  : Hayır
+
+Ses #3
+ID                                       : 4
+Biçim                                    : AAC LC
+Biçim/Bilgi                              : Advanced Audio Codec Low Complexity
+Kodek Kimliği                            : A_AAC-2
+Süre                                     : 2 sn 23 ms
+Kanal                                    : 1 kanal
+Kanal düzeni                             : M
+Örnekleme hızı                           : 44.1 kHz
+Kare hızı                                : 43.066 FPS (1024 SPF)
+Sıkıştırma modu                          : Kayıplı
+Başlık                                   : Commentary
+Yazma kütüphanesi                        : Lavc aac
+Dil                                      : İspanyolca (Latin Amerika)
+Varsayılan                               : Hayır
+Zorunlu                                  : Hayır
+
+Metin #1
+ID                                       : 5
+Biçim                                    : UTF-8
+Kodek Kimliği                            : S_TEXT/UTF8
+Kodek Kimliği/Bilgi                      : UTF-8 Plain Text
+Süre                                     : 1 sn 0 ms
+Yazma kütüphanesi                        : Lavc srt
+Dil                                      : Fransızca
+Varsayılan                               : Hayır
+Zorunlu                                  : Evet
+
+Metin #2
+ID                                       : 6
+Biçim                                    : UTF-8
+Kodek Kimliği                            : S_TEXT/UTF8
+Kodek Kimliği/Bilgi                      : UTF-8 Plain Text
+Süre                                     : 1 sn 0 ms
+Yazma kütüphanesi                        : Lavc srt
+Dil                                      : Flemenkçe (BE)
+Varsayılan                               : Hayır
+Zorunlu                                  : Hayır
+
+Metin #3
+ID                                       : 7
+Biçim                                    : UTF-8
+Kodek Kimliği                            : S_TEXT/UTF8
+Kodek Kimliği/Bilgi                      : UTF-8 Plain Text
+Süre                                     : 1 sn 0 ms
+Yazma kütüphanesi                        : Lavc srt
+Dil                                      : Çince (Tayvan)
+Varsayılan                               : Hayır
+Zorunlu                                  : Hayır
+
+Metin #4
+ID                                       : 8
+Biçim                                    : UTF-8
+Kodek Kimliği                            : S_TEXT/UTF8
+Kodek Kimliği/Bilgi                      : UTF-8 Plain Text
+Süre                                     : 1 sn 0 ms
+Yazma kütüphanesi                        : Lavc srt
+Dil                                      : Svahili
+Varsayılan                               : Hayır
+Zorunlu                                  : Hayır
+
+

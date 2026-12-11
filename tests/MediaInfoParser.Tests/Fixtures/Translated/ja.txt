@@ -1,0 +1,131 @@
+全般
+完全なパス　　　　　　　　　　　　　　　　　　　　 : sample.mkv
+フォーマット　　　　　　　　　　　　　　　　　　　 : Matroska
+フォーマットバージョン　　　　　　　　　　　　　　 : Version 4
+ファイルサイズ　　　　　　　　　　　　　　　　　　 : 96.6 KiB
+長さ　　　　　　　　　　　　　　　　　　　　　　　 : 2秒 23ミリ秒
+総ビットレート　　　　　　　　　　　　　　　　　　 : 391 kb/s
+フレームレート　　　　　　　　　　　　　　　　　　 : 24.000 fps
+書き込みソフト　　　　　　　　　　　　　　　　　　 : Lavf
+書き込みライブラリ　　　　　　　　　　　　　　　　 : Lavf
+ＥｒｒｏｒＤｅｔｅｃｔｉｏｎＴｙｐｅ　　　　　　　 : Per level 1
+
+映像
+ＩＤ　　　　　　　　　　　　　　　　　　　　　　　 : 1
+フォーマット　　　　　　　　　　　　　　　　　　　 : AVC
+フォーマット／情報　　　　　　　　　　　　　　　　 : Advanced Video Codec
+フォーマットプロファイル　　　　　　　　　　　　　 : High 4:4:4 Predictive@L1.3
+フォーマット設定　　　　　　　　　　　　　　　　　 : 1 Ref Frames
+フォーマット設定（ＣＡＢＡＣ）　　　　　　　　　　 : いいえ
+フォーマット設定（参照フレーム）　　　　　　　　　 : 1フレーム
+コーデックＩＤ　　　　　　　　　　　　　　　　　　 : V_MPEG4/ISO/AVC
+長さ　　　　　　　　　　　　　　　　　　　　　　　 : 2秒 0ミリ秒
+幅　　　　　　　　　　　　　　　　　　　　　　　　 : 320ピクセル
+高さ　　　　　　　　　　　　　　　　　　　　　　　 : 240ピクセル
+表示アスペクト比　　　　　　　　　　　　　　　　　 : 4:3
+フレームレート種別　　　　　　　　　　　　　　　　 : 固定（CFR）
+フレームレート　　　　　　　　　　　　　　　　　　 : 24.000 fps
+クロマサブサンプリング　　　　　　　　　　　　　　 : 4:4:4
+ビット深度　　　　　　　　　　　　　　　　　　　　 : 8ビット
+走査方式　　　　　　　　　　　　　　　　　　　　　 : プログレッシブ
+書き込みライブラリ　　　　　　　　　　　　　　　　 : x264 core 165 r3223 0480cb0
+エンコード設定　　　　　　　　　　　　　　　　　　 : cabac=0 / ref=1 / deblock=0:0:0 / analyse=0:0 / me=dia / subme=0 / psy=1 / psy_rd=1.00:0.00 / mixed_ref=0 / me_range=16 / chroma_me=1 / trellis=0 / 8x8dct=0 / cqm=0 / deadzone=21,11 / fast_pskip=1 / chroma_qp_offset=6 / threads=7 / lookahead_threads=1 / sliced_threads=0 / nr=0 / decimate=1 / interlaced=0 / bluray_compat=0 / constrained_intra=0 / bframes=0 / weightp=0 / keyint=250 / keyint_min=24 / scenecut=0 / intra_refresh=0 / rc=crf / mbtree=0 / crf=23.0 / qcomp=0.60 / qpmin=0 / qpmax=69 / qpstep=4 / ip_ratio=1.40 / aq=0
+既定　　　　　　　　　　　　　　　　　　　　　　　 : いいえ
+強制　　　　　　　　　　　　　　　　　　　　　　　 : いいえ
+色の範囲　　　　　　　　　　　　　　　　　　　　　 : Limited
+
+音声 #1
+ＩＤ　　　　　　　　　　　　　　　　　　　　　　　 : 2
+フォーマット　　　　　　　　　　　　　　　　　　　 : AAC LC
+フォーマット／情報　　　　　　　　　　　　　　　　 : Advanced Audio Codec Low Complexity
+コーデックＩＤ　　　　　　　　　　　　　　　　　　 : A_AAC-2
+長さ　　　　　　　　　　　　　　　　　　　　　　　 : 2秒 23ミリ秒
+チャンネル　　　　　　　　　　　　　　　　　　　　 : 1チャンネル
+チャンネルの配置　　　　　　　　　　　　　　　　　 : M
+サンプルレート　　　　　　　　　　　　　　　　　　 : 44.1 kHz
+フレームレート　　　　　　　　　　　　　　　　　　 : 43.066 fps (1024 SPF)
+圧縮方法　　　　　　　　　　　　　　　　　　　　　 : 非可逆
+タイトル　　　　　　　　　　　　　　　　　　　　　 : Main
+書き込みライブラリ　　　　　　　　　　　　　　　　 : Lavc aac
+言語　　　　　　　　　　　　　　　　　　　　　　　 : 英語
+既定　　　　　　　　　　　　　　　　　　　　　　　 : はい
+強制　　　　　　　　　　　　　　　　　　　　　　　 : いいえ
+
+音声 #2
+ＩＤ　　　　　　　　　　　　　　　　　　　　　　　 : 3
+フォーマット　　　　　　　　　　　　　　　　　　　 : AAC LC
+フォーマット／情報　　　　　　　　　　　　　　　　 : Advanced Audio Codec Low Complexity
+コーデックＩＤ　　　　　　　　　　　　　　　　　　 : A_AAC-2
+長さ　　　　　　　　　　　　　　　　　　　　　　　 : 2秒 23ミリ秒
+チャンネル　　　　　　　　　　　　　　　　　　　　 : 1チャンネル
+チャンネルの配置　　　　　　　　　　　　　　　　　 : M
+サンプルレート　　　　　　　　　　　　　　　　　　 : 44.1 kHz
+フレームレート　　　　　　　　　　　　　　　　　　 : 43.066 fps (1024 SPF)
+圧縮方法　　　　　　　　　　　　　　　　　　　　　 : 非可逆
+書き込みライブラリ　　　　　　　　　　　　　　　　 : Lavc aac
+言語　　　　　　　　　　　　　　　　　　　　　　　 : ポルトガル語 (BR)
+既定　　　　　　　　　　　　　　　　　　　　　　　 : いいえ
+強制　　　　　　　　　　　　　　　　　　　　　　　 : いいえ
+
+音声 #3
+ＩＤ　　　　　　　　　　　　　　　　　　　　　　　 : 4
+フォーマット　　　　　　　　　　　　　　　　　　　 : AAC LC
+フォーマット／情報　　　　　　　　　　　　　　　　 : Advanced Audio Codec Low Complexity
+コーデックＩＤ　　　　　　　　　　　　　　　　　　 : A_AAC-2
+長さ　　　　　　　　　　　　　　　　　　　　　　　 : 2秒 23ミリ秒
+チャンネル　　　　　　　　　　　　　　　　　　　　 : 1チャンネル
+チャンネルの配置　　　　　　　　　　　　　　　　　 : M
+サンプルレート　　　　　　　　　　　　　　　　　　 : 44.1 kHz
+フレームレート　　　　　　　　　　　　　　　　　　 : 43.066 fps (1024 SPF)
+圧縮方法　　　　　　　　　　　　　　　　　　　　　 : 非可逆
+タイトル　　　　　　　　　　　　　　　　　　　　　 : Commentary
+書き込みライブラリ　　　　　　　　　　　　　　　　 : Lavc aac
+言語　　　　　　　　　　　　　　　　　　　　　　　 : スペイン語（ラテンアメリカ）
+既定　　　　　　　　　　　　　　　　　　　　　　　 : いいえ
+強制　　　　　　　　　　　　　　　　　　　　　　　 : いいえ
+
+テキスト #1
+ＩＤ　　　　　　　　　　　　　　　　　　　　　　　 : 5
+フォーマット　　　　　　　　　　　　　　　　　　　 : UTF-8
+コーデックＩＤ　　　　　　　　　　　　　　　　　　 : S_TEXT/UTF8
+コーデックＩＤ／情報　　　　　　　　　　　　　　　 : UTF-8 Plain Text
+長さ　　　　　　　　　　　　　　　　　　　　　　　 : 1秒 0ミリ秒
+書き込みライブラリ　　　　　　　　　　　　　　　　 : Lavc srt
+言語　　　　　　　　　　　　　　　　　　　　　　　 : フランス語
+既定　　　　　　　　　　　　　　　　　　　　　　　 : いいえ
+強制　　　　　　　　　　　　　　　　　　　　　　　 : はい
+
+テキスト #2
+ＩＤ　　　　　　　　　　　　　　　　　　　　　　　 : 6
+フォーマット　　　　　　　　　　　　　　　　　　　 : UTF-8
+コーデックＩＤ　　　　　　　　　　　　　　　　　　 : S_TEXT/UTF8
+コーデックＩＤ／情報　　　　　　　　　　　　　　　 : UTF-8 Plain Text
+長さ　　　　　　　　　　　　　　　　　　　　　　　 : 1秒 0ミリ秒
+書き込みライブラリ　　　　　　　　　　　　　　　　 : Lavc srt
+言語　　　　　　　　　　　　　　　　　　　　　　　 : オランダ語 (BE)
+既定　　　　　　　　　　　　　　　　　　　　　　　 : いいえ
+強制　　　　　　　　　　　　　　　　　　　　　　　 : いいえ
+
+テキスト #3
+ＩＤ　　　　　　　　　　　　　　　　　　　　　　　 : 7
+フォーマット　　　　　　　　　　　　　　　　　　　 : UTF-8
+コーデックＩＤ　　　　　　　　　　　　　　　　　　 : S_TEXT/UTF8
+コーデックＩＤ／情報　　　　　　　　　　　　　　　 : UTF-8 Plain Text
+長さ　　　　　　　　　　　　　　　　　　　　　　　 : 1秒 0ミリ秒
+書き込みライブラリ　　　　　　　　　　　　　　　　 : Lavc srt
+言語　　　　　　　　　　　　　　　　　　　　　　　 : 中国語（台湾）
+既定　　　　　　　　　　　　　　　　　　　　　　　 : いいえ
+強制　　　　　　　　　　　　　　　　　　　　　　　 : いいえ
+
+テキスト #4
+ＩＤ　　　　　　　　　　　　　　　　　　　　　　　 : 8
+フォーマット　　　　　　　　　　　　　　　　　　　 : UTF-8
+コーデックＩＤ　　　　　　　　　　　　　　　　　　 : S_TEXT/UTF8
+コーデックＩＤ／情報　　　　　　　　　　　　　　　 : UTF-8 Plain Text
+長さ　　　　　　　　　　　　　　　　　　　　　　　 : 1秒 0ミリ秒
+書き込みライブラリ　　　　　　　　　　　　　　　　 : Lavc srt
+言語　　　　　　　　　　　　　　　　　　　　　　　 : スワヒリ語
+既定　　　　　　　　　　　　　　　　　　　　　　　 : いいえ
+強制　　　　　　　　　　　　　　　　　　　　　　　 : いいえ
+
+

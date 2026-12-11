@@ -1,0 +1,131 @@
+Allmänt
+Fullständigt namn                       : sample.mkv
+Format                                  : Matroska
+Formatversion                           : Version 4
+Filstorlek                              : 96,6 KiB
+Varaktighet                             : 2 sek 23 ms
+Sammanlagt dataflöde                    : 391 kb/s
+Bildfrekvens                            : 24,000 FPS
+Skrivande program                       : Lavf
+Skrivande bibliotek                     : Lavf
+ErrorDetectionType                      : Per level 1
+
+Video
+ID                                      : 1
+Format                                  : AVC
+Format/Info                             : Advanced Video Codec
+Formatprofil                            : High 4:4:4 Predictive@L1.3
+Formatinställningar                     : 1 Ref Frames
+Formatinställningar, CABAC              : Nej
+Formatinställningar, RefFrames          : 1 bildruta
+Kodek-ID                                : V_MPEG4/ISO/AVC
+Varaktighet                             : 2 sek 0 ms
+Bredd                                   : 320 pixlar
+Höjd                                    : 240 pixlar
+Skärmbildförhållande                    : 4:3
+Bildfrekvensläge                        : Konstant
+Bildfrekvens                            : 24,000 FPS
+Kroma-delsampling                       : 4:4:4
+Bitdjup                                 : 8 bit
+Skanningstyp                            : Progressiv
+Skrivande bibliotek                     : x264 core 165 r3223 0480cb0
+Kodningsinställningar                   : cabac=0 / ref=1 / deblock=0:0:0 / analyse=0:0 / me=dia / subme=0 / psy=1 / psy_rd=1.00:0.00 / mixed_ref=0 / me_range=16 / chroma_me=1 / trellis=0 / 8x8dct=0 / cqm=0 / deadzone=21,11 / fast_pskip=1 / chroma_qp_offset=6 / threads=7 / lookahead_threads=1 / sliced_threads=0 / nr=0 / decimate=1 / interlaced=0 / bluray_compat=0 / constrained_intra=0 / bframes=0 / weightp=0 / keyint=250 / keyint_min=24 / scenecut=0 / intra_refresh=0 / rc=crf / mbtree=0 / crf=23.0 / qcomp=0.60 / qpmin=0 / qpmax=69 / qpstep=4 / ip_ratio=1.40 / aq=0
+Standard                                : Nej
+Tvingad                                 : Nej
+Färgskala                               : Limited
+
+Ljud #1
+ID                                      : 2
+Format                                  : AAC LC
+Format/Info                             : Advanced Audio Codec Low Complexity
+Kodek-ID                                : A_AAC-2
+Varaktighet                             : 2 sek 23 ms
+Kanal(er)                               : 1 kanal
+Kanallayout                             : M
+Samplingsfrekvens                       : 44,1 kHz
+Bildfrekvens                            : 43,066 FPS (1024 SPF)
+Komprimeringsläge                       : Förstörande
+Titel                                   : Main
+Skrivande bibliotek                     : Lavc aac
+Språk                                   : Engelska
+Standard                                : Ja
+Tvingad                                 : Nej
+
+Ljud #2
+ID                                      : 3
+Format                                  : AAC LC
+Format/Info                             : Advanced Audio Codec Low Complexity
+Kodek-ID                                : A_AAC-2
+Varaktighet                             : 2 sek 23 ms
+Kanal(er)                               : 1 kanal
+Kanallayout                             : M
+Samplingsfrekvens                       : 44,1 kHz
+Bildfrekvens                            : 43,066 FPS (1024 SPF)
+Komprimeringsläge                       : Förstörande
+Skrivande bibliotek                     : Lavc aac
+Språk                                   : Portugisiska (BR)
+Standard                                : Nej
+Tvingad                                 : Nej
+
+Ljud #3
+ID                                      : 4
+Format                                  : AAC LC
+Format/Info                             : Advanced Audio Codec Low Complexity
+Kodek-ID                                : A_AAC-2
+Varaktighet                             : 2 sek 23 ms
+Kanal(er)                               : 1 kanal
+Kanallayout                             : M
+Samplingsfrekvens                       : 44,1 kHz
+Bildfrekvens                            : 43,066 FPS (1024 SPF)
+Komprimeringsläge                       : Förstörande
+Titel                                   : Commentary
+Skrivande bibliotek                     : Lavc aac
+Språk                                   : Spanska (Latinamerika)
+Standard                                : Nej
+Tvingad                                 : Nej
+
+Text #1
+ID                                      : 5
+Format                                  : UTF-8
+Kodek-ID                                : S_TEXT/UTF8
+Kodek-ID/Info                           : UTF-8 Plain Text
+Varaktighet                             : 1 sek 0 ms
+Skrivande bibliotek                     : Lavc srt
+Språk                                   : Franska
+Standard                                : Nej
+Tvingad                                 : Ja
+
+Text #2
+ID                                      : 6
+Format                                  : UTF-8
+Kodek-ID                                : S_TEXT/UTF8
+Kodek-ID/Info                           : UTF-8 Plain Text
+Varaktighet                             : 1 sek 0 ms
+Skrivande bibliotek                     : Lavc srt
+Språk                                   : Nederländska (BE)
+Standard                                : Nej
+Tvingad                                 : Nej
+
+Text #3
+ID                                      : 7
+Format                                  : UTF-8
+Kodek-ID                                : S_TEXT/UTF8
+Kodek-ID/Info                           : UTF-8 Plain Text
+Varaktighet                             : 1 sek 0 ms
+Skrivande bibliotek                     : Lavc srt
+Språk                                   : Kinesiska (Taiwan)
+Standard                                : Nej
+Tvingad                                 : Nej
+
+Text #4
+ID                                      : 8
+Format                                  : UTF-8
+Kodek-ID                                : S_TEXT/UTF8
+Kodek-ID/Info                           : UTF-8 Plain Text
+Varaktighet                             : 1 sek 0 ms
+Skrivande bibliotek                     : Lavc srt
+Språk                                   : Swahili
+Standard                                : Nej
+Tvingad                                 : Nej
+
+

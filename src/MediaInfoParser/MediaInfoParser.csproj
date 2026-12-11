@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>MediaInfoTools</RootNamespace>
+    <AssemblyName>MediaInfoParser</AssemblyName>
+    <AnalysisMode>Recommended</AnalysisMode>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\MediaInfoTranslations.tsv" LogicalName="MediaInfoTools.Resources.MediaInfoTranslations.tsv" />
+  </ItemGroup>
+
+</Project>

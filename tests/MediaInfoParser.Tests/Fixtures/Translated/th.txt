@@ -1,0 +1,131 @@
+ทั่วไป
+ชื่อเต็ม                                 : sample.mkv
+รูปแบบ                                   : Matroska
+เวอร์ชันรูปแบบ                           : Version 4
+ขนาดไฟล์                                 : 96.6 KiB
+ระยะเวลา                                 : 2 s 23 ms
+บิตเรตทั้งหมด                            : 391 Kbps
+เฟรมเรต                                  : 24.000 fps
+แอปพลิเคชันที่ใช้เขียน                   : Lavf
+ไลบรารีที่ใช้เขียน                       : Lavf
+ErrorDetectionType                       : Per level 1
+
+วีดีโอ
+ID                                       : 1
+รูปแบบ                                   : AVC
+รูปแบบ/ข้อมูล                            : Advanced Video Codec
+โพรไฟล์รูปแบบ                            : High 4:4:4 Predictive@L1.3
+ตั้งค่ารูปแบบ                            : 1 Ref Frames
+ตั้งค่ารูปแบบ, CABAC                     : ไม่ใช่
+ตั้งค่ารูปแบบ, RefFrames                 : 1 เฟรม
+รหัสประจำตัว Codec                       : V_MPEG4/ISO/AVC
+ระยะเวลา                                 : 2 s 0 ms
+ความกว้าง                                : 320 พิกเซล
+ความสูง                                  : 240 พิกเซล
+อัตราการแสดงผล                           : 4:3
+เฟรมเรตโหมด                              : คงที่
+เฟรมเรต                                  : 24.000 fps
+Chroma subsampling                       : 4:4:4
+ความลึกบิต                               : 8 บิต
+ชนิดการสแกน                              : Progressive
+ไลบรารีที่ใช้เขียน                       : x264 core 165 r3223 0480cb0
+ตั้งค่าการเข้ารหัส                       : cabac=0 / ref=1 / deblock=0:0:0 / analyse=0:0 / me=dia / subme=0 / psy=1 / psy_rd=1.00:0.00 / mixed_ref=0 / me_range=16 / chroma_me=1 / trellis=0 / 8x8dct=0 / cqm=0 / deadzone=21,11 / fast_pskip=1 / chroma_qp_offset=6 / threads=7 / lookahead_threads=1 / sliced_threads=0 / nr=0 / decimate=1 / interlaced=0 / bluray_compat=0 / constrained_intra=0 / bframes=0 / weightp=0 / keyint=250 / keyint_min=24 / scenecut=0 / intra_refresh=0 / rc=crf / mbtree=0 / crf=23.0 / qcomp=0.60 / qpmin=0 / qpmax=69 / qpstep=4 / ip_ratio=1.40 / aq=0
+ค่าเริ่มต้น                              : ไม่ใช่
+บังคับ                                   : ไม่ใช่
+ช่วงสี                                   : Limited
+
+เสียง #1
+ID                                       : 2
+รูปแบบ                                   : AAC LC
+รูปแบบ/ข้อมูล                            : Advanced Audio Codec Low Complexity
+รหัสประจำตัว Codec                       : A_AAC-2
+ระยะเวลา                                 : 2 s 23 ms
+ช่อง                                     : 1 ช่อง
+การจัดวางช่อง                            : M
+อัตราการสุ่มตัวอย่าง                     : 44.1 KHz
+เฟรมเรต                                  : 43.066 fps (1024 SPF)
+โหมดการบีบอัด                            : สูญเสียข้อมูล
+ชื่อเรื่อง                               : Main
+ไลบรารีที่ใช้เขียน                       : Lavc aac
+ภาษา                                     : อังกฤษ
+ค่าเริ่มต้น                              : ใช่
+บังคับ                                   : ไม่ใช่
+
+เสียง #2
+ID                                       : 3
+รูปแบบ                                   : AAC LC
+รูปแบบ/ข้อมูล                            : Advanced Audio Codec Low Complexity
+รหัสประจำตัว Codec                       : A_AAC-2
+ระยะเวลา                                 : 2 s 23 ms
+ช่อง                                     : 1 ช่อง
+การจัดวางช่อง                            : M
+อัตราการสุ่มตัวอย่าง                     : 44.1 KHz
+เฟรมเรต                                  : 43.066 fps (1024 SPF)
+โหมดการบีบอัด                            : สูญเสียข้อมูล
+ไลบรารีที่ใช้เขียน                       : Lavc aac
+ภาษา                                     : โปรตุเกส (BR)
+ค่าเริ่มต้น                              : ไม่ใช่
+บังคับ                                   : ไม่ใช่
+
+เสียง #3
+ID                                       : 4
+รูปแบบ                                   : AAC LC
+รูปแบบ/ข้อมูล                            : Advanced Audio Codec Low Complexity
+รหัสประจำตัว Codec                       : A_AAC-2
+ระยะเวลา                                 : 2 s 23 ms
+ช่อง                                     : 1 ช่อง
+การจัดวางช่อง                            : M
+อัตราการสุ่มตัวอย่าง                     : 44.1 KHz
+เฟรมเรต                                  : 43.066 fps (1024 SPF)
+โหมดการบีบอัด                            : สูญเสียข้อมูล
+ชื่อเรื่อง                               : Commentary
+ไลบรารีที่ใช้เขียน                       : Lavc aac
+ภาษา                                     : สเปน (ละตินอเมริกา)
+ค่าเริ่มต้น                              : ไม่ใช่
+บังคับ                                   : ไม่ใช่
+
+ข้อความ #1
+ID                                       : 5
+รูปแบบ                                   : UTF-8
+รหัสประจำตัว Codec                       : S_TEXT/UTF8
+รหัสประจำตัว Codec/ข้อมูล                : UTF-8 Plain Text
+ระยะเวลา                                 : 1 s 0 ms
+ไลบรารีที่ใช้เขียน                       : Lavc srt
+ภาษา                                     : ฝรั่งเศส
+ค่าเริ่มต้น                              : ไม่ใช่
+บังคับ                                   : ใช่
+
+ข้อความ #2
+ID                                       : 6
+รูปแบบ                                   : UTF-8
+รหัสประจำตัว Codec                       : S_TEXT/UTF8
+รหัสประจำตัว Codec/ข้อมูล                : UTF-8 Plain Text
+ระยะเวลา                                 : 1 s 0 ms
+ไลบรารีที่ใช้เขียน                       : Lavc srt
+ภาษา                                     : ดัทช์ (BE)
+ค่าเริ่มต้น                              : ไม่ใช่
+บังคับ                                   : ไม่ใช่
+
+ข้อความ #3
+ID                                       : 7
+รูปแบบ                                   : UTF-8
+รหัสประจำตัว Codec                       : S_TEXT/UTF8
+รหัสประจำตัว Codec/ข้อมูล                : UTF-8 Plain Text
+ระยะเวลา                                 : 1 s 0 ms
+ไลบรารีที่ใช้เขียน                       : Lavc srt
+ภาษา                                     : จีน (ไต้หวัน)
+ค่าเริ่มต้น                              : ไม่ใช่
+บังคับ                                   : ไม่ใช่
+
+ข้อความ #4
+ID                                       : 8
+รูปแบบ                                   : UTF-8
+รหัสประจำตัว Codec                       : S_TEXT/UTF8
+รหัสประจำตัว Codec/ข้อมูล                : UTF-8 Plain Text
+ระยะเวลา                                 : 1 s 0 ms
+ไลบรารีที่ใช้เขียน                       : Lavc srt
+ภาษา                                     : สวาฮีลี
+ค่าเริ่มต้น                              : ไม่ใช่
+บังคับ                                   : ไม่ใช่
+
+

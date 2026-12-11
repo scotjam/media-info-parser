@@ -1,0 +1,131 @@
+Általános
+Teljes név                               : sample.mkv
+Formátum                                 : Matroska
+Formátum változat                        : Version 4
+Fájlméret                                : 96,6 KiB
+Időtartam                                : 2 mp 23 ms
+Teljes adatsebesség                      : 391 kb/s
+Képkockasebesség                         : 24,000 FPS
+Kódoló szoftver                          : Lavf
+Kódoló könyvtár                          : Lavf
+ErrorDetectionType                       : Per level 1
+
+Kép
+Sáv száma                                : 1
+Formátum                                 : AVC
+Formátum/adatok                          : Advanced Video Codec
+Formátum profil                          : High 4:4:4 Predictive@L1.3
+Formátum beállítások                     : 1 Ref Frames
+Formátum beállítások, CABAC              : nem
+Formátum beállítások, RefFrames          : 1 képkocka
+Kódek azonosító                          : V_MPEG4/ISO/AVC
+Időtartam                                : 2 mp 0 ms
+Szélesség                                : 320 képpont
+Magasság                                 : 240 képpont
+Képarány                                 : 4:3
+Képkockasebességi mód                    : állandó
+Képkockasebesség                         : 24,000 FPS
+Színjel-alulmintavételezés               : 4:4:4
+Bitmélység                               : 8 bit
+Sorváltás típusa                         : folytonos
+Kódoló könyvtár                          : x264 core 165 r3223 0480cb0
+Kódoló könyvtár beállításai              : cabac=0 / ref=1 / deblock=0:0:0 / analyse=0:0 / me=dia / subme=0 / psy=1 / psy_rd=1.00:0.00 / mixed_ref=0 / me_range=16 / chroma_me=1 / trellis=0 / 8x8dct=0 / cqm=0 / deadzone=21,11 / fast_pskip=1 / chroma_qp_offset=6 / threads=7 / lookahead_threads=1 / sliced_threads=0 / nr=0 / decimate=1 / interlaced=0 / bluray_compat=0 / constrained_intra=0 / bframes=0 / weightp=0 / keyint=250 / keyint_min=24 / scenecut=0 / intra_refresh=0 / rc=crf / mbtree=0 / crf=23.0 / qcomp=0.60 / qpmin=0 / qpmax=69 / qpstep=4 / ip_ratio=1.40 / aq=0
+Alapértelmezett                          : nem
+Kényszerített                            : nem
+Színtartomány                            : Limited
+
+Hang #1
+Sáv száma                                : 2
+Formátum                                 : AAC LC
+Formátum/adatok                          : Advanced Audio Codec Low Complexity
+Kódek azonosító                          : A_AAC-2
+Időtartam                                : 2 mp 23 ms
+Csatornák száma                          : 1 csatorna
+Csatornaelrendezés                       : M
+Mintavételezési gyakoriság               : 44,1 kHz
+Képkockasebesség                         : 43,066 FPS (1024 SPF)
+Tömörítési mód                           : veszteséges
+Cím                                      : Main
+Kódoló könyvtár                          : Lavc aac
+Nyelv                                    : angol
+Alapértelmezett                          : igen
+Kényszerített                            : nem
+
+Hang #2
+Sáv száma                                : 3
+Formátum                                 : AAC LC
+Formátum/adatok                          : Advanced Audio Codec Low Complexity
+Kódek azonosító                          : A_AAC-2
+Időtartam                                : 2 mp 23 ms
+Csatornák száma                          : 1 csatorna
+Csatornaelrendezés                       : M
+Mintavételezési gyakoriság               : 44,1 kHz
+Képkockasebesség                         : 43,066 FPS (1024 SPF)
+Tömörítési mód                           : veszteséges
+Kódoló könyvtár                          : Lavc aac
+Nyelv                                    : portugál (BR)
+Alapértelmezett                          : nem
+Kényszerített                            : nem
+
+Hang #3
+Sáv száma                                : 4
+Formátum                                 : AAC LC
+Formátum/adatok                          : Advanced Audio Codec Low Complexity
+Kódek azonosító                          : A_AAC-2
+Időtartam                                : 2 mp 23 ms
+Csatornák száma                          : 1 csatorna
+Csatornaelrendezés                       : M
+Mintavételezési gyakoriság               : 44,1 kHz
+Képkockasebesség                         : 43,066 FPS (1024 SPF)
+Tömörítési mód                           : veszteséges
+Cím                                      : Commentary
+Kódoló könyvtár                          : Lavc aac
+Nyelv                                    : spanyol (Latin-Amerika)
+Alapértelmezett                          : nem
+Kényszerített                            : nem
+
+Szöveg #1
+Sáv száma                                : 5
+Formátum                                 : UTF-8
+Kódek azonosító                          : S_TEXT/UTF8
+Kódek azonosító/adatok                   : UTF-8 Plain Text
+Időtartam                                : 1 mp 0 ms
+Kódoló könyvtár                          : Lavc srt
+Nyelv                                    : francia
+Alapértelmezett                          : nem
+Kényszerített                            : igen
+
+Szöveg #2
+Sáv száma                                : 6
+Formátum                                 : UTF-8
+Kódek azonosító                          : S_TEXT/UTF8
+Kódek azonosító/adatok                   : UTF-8 Plain Text
+Időtartam                                : 1 mp 0 ms
+Kódoló könyvtár                          : Lavc srt
+Nyelv                                    : holland (BE)
+Alapértelmezett                          : nem
+Kényszerített                            : nem
+
+Szöveg #3
+Sáv száma                                : 7
+Formátum                                 : UTF-8
+Kódek azonosító                          : S_TEXT/UTF8
+Kódek azonosító/adatok                   : UTF-8 Plain Text
+Időtartam                                : 1 mp 0 ms
+Kódoló könyvtár                          : Lavc srt
+Nyelv                                    : kínai (Tajvan)
+Alapértelmezett                          : nem
+Kényszerített                            : nem
+
+Szöveg #4
+Sáv száma                                : 8
+Formátum                                 : UTF-8
+Kódek azonosító                          : S_TEXT/UTF8
+Kódek azonosító/adatok                   : UTF-8 Plain Text
+Időtartam                                : 1 mp 0 ms
+Kódoló könyvtár                          : Lavc srt
+Nyelv                                    : szuahéli
+Alapértelmezett                          : nem
+Kényszerített                            : nem
+
+

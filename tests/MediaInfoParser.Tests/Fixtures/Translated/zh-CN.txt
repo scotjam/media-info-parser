@@ -1,0 +1,131 @@
+通用
+完整名称　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : sample.mkv
+格式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : Matroska
+格式版本　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : Version 4
+文件大小　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 96.6 KiB
+时长　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 2 秒 23 毫秒
+总体码率　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 391 kb/s
+帧率　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 24.000 FPS
+编码程序　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : Lavf
+编码函数库　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : Lavf
+ＥｒｒｏｒＤｅｔｅｃｔｉｏｎＴｙｐｅ　　　　　　　　　　　　　　　　　　　　　　 : Per level 1
+
+视频
+ＩＤ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 1
+格式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : AVC
+格式／信息　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : Advanced Video Codec
+格式配置　（Ｐｒｏｆｉｌｅ）　　　　　　　　　　　　　　　　　　　　　　　　　　 : High 4:4:4 Predictive@L1.3
+格式设置　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 1 Ref Frames
+格式设置，　ＣＡＢＡＣ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 否
+格式设置，　参考帧　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 1 帧
+编解码器　ＩＤ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : V_MPEG4/ISO/AVC
+时长　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 2 秒 0 毫秒
+宽度　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 320 像素
+高度　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 240 像素
+画面比例　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 4:3
+帧率模式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 恒定
+帧率　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 24.000 FPS
+色度抽样　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 4:4:4
+位深　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 8 位
+扫描类型　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 逐行扫描
+编码函数库　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : x264 core 165 r3223 0480cb0
+编码设置　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : cabac=0 / ref=1 / deblock=0:0:0 / analyse=0:0 / me=dia / subme=0 / psy=1 / psy_rd=1.00:0.00 / mixed_ref=0 / me_range=16 / chroma_me=1 / trellis=0 / 8x8dct=0 / cqm=0 / deadzone=21,11 / fast_pskip=1 / chroma_qp_offset=6 / threads=7 / lookahead_threads=1 / sliced_threads=0 / nr=0 / decimate=1 / interlaced=0 / bluray_compat=0 / constrained_intra=0 / bframes=0 / weightp=0 / keyint=250 / keyint_min=24 / scenecut=0 / intra_refresh=0 / rc=crf / mbtree=0 / crf=23.0 / qcomp=0.60 / qpmin=0 / qpmax=69 / qpstep=4 / ip_ratio=1.40 / aq=0
+默认　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 否
+强制　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 否
+色彩范围　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : Limited
+
+音频 #1
+ＩＤ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 2
+格式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : AAC LC
+格式／信息　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : Advanced Audio Codec Low Complexity
+编解码器　ＩＤ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : A_AAC-2
+时长　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 2 秒 23 毫秒
+声道数　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 1 声道
+声道布局　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : M
+采样率　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 44.1 kHz
+帧率　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 43.066 FPS (1024 SPF)
+压缩模式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 有损
+标题　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : Main
+编码函数库　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : Lavc aac
+语言　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 英语 (English)
+默认　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 是
+强制　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 否
+
+音频 #2
+ＩＤ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 3
+格式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : AAC LC
+格式／信息　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : Advanced Audio Codec Low Complexity
+编解码器　ＩＤ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : A_AAC-2
+时长　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 2 秒 23 毫秒
+声道数　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 1 声道
+声道布局　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : M
+采样率　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 44.1 kHz
+帧率　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 43.066 FPS (1024 SPF)
+压缩模式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 有损
+编码函数库　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : Lavc aac
+语言　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 葡萄牙语 (Portuguese) (BR)
+默认　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 否
+强制　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 否
+
+音频 #3
+ＩＤ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 4
+格式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : AAC LC
+格式／信息　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : Advanced Audio Codec Low Complexity
+编解码器　ＩＤ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : A_AAC-2
+时长　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 2 秒 23 毫秒
+声道数　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 1 声道
+声道布局　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : M
+采样率　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 44.1 kHz
+帧率　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 43.066 FPS (1024 SPF)
+压缩模式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 有损
+标题　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : Commentary
+编码函数库　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : Lavc aac
+语言　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 拉美西班牙语 (Spanish, Latin America)
+默认　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 否
+强制　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 否
+
+文本 #1
+ＩＤ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 5
+格式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : UTF-8
+编解码器　ＩＤ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : S_TEXT/UTF8
+编解码器　ＩＤ／信息　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : UTF-8 Plain Text
+时长　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 1 秒 0 毫秒
+编码函数库　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : Lavc srt
+语言　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 法语 (French)
+默认　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 否
+强制　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 是
+
+文本 #2
+ＩＤ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 6
+格式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : UTF-8
+编解码器　ＩＤ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : S_TEXT/UTF8
+编解码器　ＩＤ／信息　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : UTF-8 Plain Text
+时长　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 1 秒 0 毫秒
+编码函数库　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : Lavc srt
+语言　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 荷兰语 (Dutch) (BE)
+默认　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 否
+强制　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 否
+
+文本 #3
+ＩＤ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 7
+格式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : UTF-8
+编解码器　ＩＤ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : S_TEXT/UTF8
+编解码器　ＩＤ／信息　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : UTF-8 Plain Text
+时长　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 1 秒 0 毫秒
+编码函数库　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : Lavc srt
+语言　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 中文 (台湾)
+默认　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 否
+强制　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 否
+
+文本 #4
+ＩＤ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 8
+格式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : UTF-8
+编解码器　ＩＤ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : S_TEXT/UTF8
+编解码器　ＩＤ／信息　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : UTF-8 Plain Text
+时长　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 1 秒 0 毫秒
+编码函数库　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : Lavc srt
+语言　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 斯瓦希里语 (Swahili)
+默认　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 否
+强制　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 : 否
+
+

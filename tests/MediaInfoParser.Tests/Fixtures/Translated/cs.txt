@@ -1,0 +1,131 @@
+Obecné
+Úplná cesta k souboru                    : sample.mkv
+Formát                                   : Matroska
+Verze formátu                            : Version 4
+Velikost souboru                         : 96,6 KiB
+Doba trvání                              : 2 s 23 ms
+Celkový datový tok                       : 391 kb/s
+Snímková frekvence                       : 24,000 FPS
+Aplikace použitá k vytvoření             : Lavf
+Knihovna použitá k vytvoření             : Lavf
+ErrorDetectionType                       : Per level 1
+
+Video
+ID                                       : 1
+Formát                                   : AVC
+Formát/Informace                         : Advanced Video Codec
+Profil formátu                           : High 4:4:4 Predictive@L1.3
+Nastavení formátu                        : 1 Ref Frames
+Nastavení formátu, CABAC                 : Ne
+Nastavení formátu, referenční snímky     : 1 snímek
+ID kodeku                                : V_MPEG4/ISO/AVC
+Doba trvání                              : 2 s 0 ms
+Šířka                                    : 320 pixelů
+Výška                                    : 240 pixelů
+Poměr stran                              : 4:3
+Režim snímkové frekvence                 : Konstantní
+Snímková frekvence                       : 24,000 FPS
+Podvzorkování barvonosných složek        : 4:4:4
+Bitová hloubka                           : 8 bitů
+Typ řádkování                            : Progresivní
+Knihovna použitá k vytvoření             : x264 core 165 r3223 0480cb0
+Nastavení kódování                       : cabac=0 / ref=1 / deblock=0:0:0 / analyse=0:0 / me=dia / subme=0 / psy=1 / psy_rd=1.00:0.00 / mixed_ref=0 / me_range=16 / chroma_me=1 / trellis=0 / 8x8dct=0 / cqm=0 / deadzone=21,11 / fast_pskip=1 / chroma_qp_offset=6 / threads=7 / lookahead_threads=1 / sliced_threads=0 / nr=0 / decimate=1 / interlaced=0 / bluray_compat=0 / constrained_intra=0 / bframes=0 / weightp=0 / keyint=250 / keyint_min=24 / scenecut=0 / intra_refresh=0 / rc=crf / mbtree=0 / crf=23.0 / qcomp=0.60 / qpmin=0 / qpmax=69 / qpstep=4 / ip_ratio=1.40 / aq=0
+Výchozí                                  : Ne
+Vynuceno                                 : Ne
+Barevný rozsah                           : Limited
+
+Zvuk #1
+ID                                       : 2
+Formát                                   : AAC LC
+Formát/Informace                         : Advanced Audio Codec Low Complexity
+ID kodeku                                : A_AAC-2
+Doba trvání                              : 2 s 23 ms
+Kanál(y)                                 : 1 kanál
+Rozložení kanálů                         : M
+Vzorkovací frekvence                     : 44,1 kHz
+Snímková frekvence                       : 43,066 FPS (1024 SPF)
+Režim komprese                           : Ztrátový
+Název                                    : Main
+Knihovna použitá k vytvoření             : Lavc aac
+Jazyk                                    : Angličtina
+Výchozí                                  : Ano
+Vynuceno                                 : Ne
+
+Zvuk #2
+ID                                       : 3
+Formát                                   : AAC LC
+Formát/Informace                         : Advanced Audio Codec Low Complexity
+ID kodeku                                : A_AAC-2
+Doba trvání                              : 2 s 23 ms
+Kanál(y)                                 : 1 kanál
+Rozložení kanálů                         : M
+Vzorkovací frekvence                     : 44,1 kHz
+Snímková frekvence                       : 43,066 FPS (1024 SPF)
+Režim komprese                           : Ztrátový
+Knihovna použitá k vytvoření             : Lavc aac
+Jazyk                                    : Portugalština (BR)
+Výchozí                                  : Ne
+Vynuceno                                 : Ne
+
+Zvuk #3
+ID                                       : 4
+Formát                                   : AAC LC
+Formát/Informace                         : Advanced Audio Codec Low Complexity
+ID kodeku                                : A_AAC-2
+Doba trvání                              : 2 s 23 ms
+Kanál(y)                                 : 1 kanál
+Rozložení kanálů                         : M
+Vzorkovací frekvence                     : 44,1 kHz
+Snímková frekvence                       : 43,066 FPS (1024 SPF)
+Režim komprese                           : Ztrátový
+Název                                    : Commentary
+Knihovna použitá k vytvoření             : Lavc aac
+Jazyk                                    : Španělština (Latinská Amerika)
+Výchozí                                  : Ne
+Vynuceno                                 : Ne
+
+Text #1
+ID                                       : 5
+Formát                                   : UTF-8
+ID kodeku                                : S_TEXT/UTF8
+ID kodeku/Informace                      : UTF-8 Plain Text
+Doba trvání                              : 1 s 0 ms
+Knihovna použitá k vytvoření             : Lavc srt
+Jazyk                                    : Francouzština
+Výchozí                                  : Ne
+Vynuceno                                 : Ano
+
+Text #2
+ID                                       : 6
+Formát                                   : UTF-8
+ID kodeku                                : S_TEXT/UTF8
+ID kodeku/Informace                      : UTF-8 Plain Text
+Doba trvání                              : 1 s 0 ms
+Knihovna použitá k vytvoření             : Lavc srt
+Jazyk                                    : Nizozemština (BE)
+Výchozí                                  : Ne
+Vynuceno                                 : Ne
+
+Text #3
+ID                                       : 7
+Formát                                   : UTF-8
+ID kodeku                                : S_TEXT/UTF8
+ID kodeku/Informace                      : UTF-8 Plain Text
+Doba trvání                              : 1 s 0 ms
+Knihovna použitá k vytvoření             : Lavc srt
+Jazyk                                    : Čínština (Tchaj-wan)
+Výchozí                                  : Ne
+Vynuceno                                 : Ne
+
+Text #4
+ID                                       : 8
+Formát                                   : UTF-8
+ID kodeku                                : S_TEXT/UTF8
+ID kodeku/Informace                      : UTF-8 Plain Text
+Doba trvání                              : 1 s 0 ms
+Knihovna použitá k vytvoření             : Lavc srt
+Jazyk                                    : Svahilština
+Výchozí                                  : Ne
+Vynuceno                                 : Ne
+
+

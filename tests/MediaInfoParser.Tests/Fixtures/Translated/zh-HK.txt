@@ -1,0 +1,131 @@
+一般
+路徑　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：sample.mkv
+格式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：Matroska
+格式版本　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：Version 4
+檔案大小　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：96.6 KiB
+時間長度　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：2秒 23毫秒
+整體流量　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：391 kb/s
+畫格率　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：24.000 FPS
+編碼程式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：Lavf
+編碼函式庫　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：Lavf
+ＥｒｒｏｒＤｅｔｅｃｔｉｏｎＴｙｐｅ　　　　　　　　　　　　　　　　　　　　　　：Per level 1
+
+影像
+識別字　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：1
+格式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：AVC
+格式／描述　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：Advanced Video Codec
+格式類型　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：High 4:4:4 Predictive@L1.3
+格式設定　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：1 Ref Frames
+格式設定　－　ＣＡＢＡＣ　　　　　　　　　　　　　　　　　　　　　　　　　　　　：否
+格式設定　－　參考畫格　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：1 個畫格
+編碼代號　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：V_MPEG4/ISO/AVC
+時間長度　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：2秒 0毫秒
+闊　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：320 像素
+高　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：240 像素
+顯示闊高比　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：4:3
+畫格率模式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：固定式
+畫格率　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：24.000 FPS
+色度取樣　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：4:4:4
+深度　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：8 個位元
+掃描型態　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：逐行掃描
+編碼函式庫　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：x264 core 165 r3223 0480cb0
+編碼設定　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：cabac=0 / ref=1 / deblock=0:0:0 / analyse=0:0 / me=dia / subme=0 / psy=1 / psy_rd=1.00:0.00 / mixed_ref=0 / me_range=16 / chroma_me=1 / trellis=0 / 8x8dct=0 / cqm=0 / deadzone=21,11 / fast_pskip=1 / chroma_qp_offset=6 / threads=7 / lookahead_threads=1 / sliced_threads=0 / nr=0 / decimate=1 / interlaced=0 / bluray_compat=0 / constrained_intra=0 / bframes=0 / weightp=0 / keyint=250 / keyint_min=24 / scenecut=0 / intra_refresh=0 / rc=crf / mbtree=0 / crf=23.0 / qcomp=0.60 / qpmin=0 / qpmax=69 / qpstep=4 / ip_ratio=1.40 / aq=0
+預設　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：否
+強制　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：否
+色彩範圍　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：Limited
+
+聲音＃1
+識別字　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：2
+格式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：AAC LC
+格式／描述　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：Advanced Audio Codec Low Complexity
+編碼代號　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：A_AAC-2
+時間長度　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：2秒 23毫秒
+聲道數　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：1 聲道
+聲道佈置　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：M
+取樣率　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：44.1 kHz
+畫格率　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：43.066 FPS (1024 SPF)
+壓縮模式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：有損
+標題　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：Main
+編碼函式庫　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：Lavc aac
+語言　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：英語　English
+預設　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：是
+強制　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：否
+
+聲音＃2
+識別字　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：3
+格式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：AAC LC
+格式／描述　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：Advanced Audio Codec Low Complexity
+編碼代號　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：A_AAC-2
+時間長度　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：2秒 23毫秒
+聲道數　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：1 聲道
+聲道佈置　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：M
+取樣率　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：44.1 kHz
+畫格率　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：43.066 FPS (1024 SPF)
+壓縮模式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：有損
+編碼函式庫　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：Lavc aac
+語言　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：葡語　Portuguese (BR)
+預設　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：否
+強制　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：否
+
+聲音＃3
+識別字　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：4
+格式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：AAC LC
+格式／描述　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：Advanced Audio Codec Low Complexity
+編碼代號　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：A_AAC-2
+時間長度　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：2秒 23毫秒
+聲道數　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：1 聲道
+聲道佈置　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：M
+取樣率　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：44.1 kHz
+畫格率　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：43.066 FPS (1024 SPF)
+壓縮模式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：有損
+標題　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：Commentary
+編碼函式庫　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：Lavc aac
+語言　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：拉丁美洲西班牙語　Spanish (Latin America)
+預設　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：否
+強制　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：否
+
+文字＃1
+識別字　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：5
+格式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：UTF-8
+編碼代號　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：S_TEXT/UTF8
+編碼代號／描述　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：UTF-8 Plain Text
+時間長度　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：1秒 0毫秒
+編碼函式庫　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：Lavc srt
+語言　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：法語　French
+預設　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：否
+強制　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：是
+
+文字＃2
+識別字　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：6
+格式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：UTF-8
+編碼代號　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：S_TEXT/UTF8
+編碼代號／描述　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：UTF-8 Plain Text
+時間長度　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：1秒 0毫秒
+編碼函式庫　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：Lavc srt
+語言　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：荷蘭語　Dutch (BE)
+預設　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：否
+強制　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：否
+
+文字＃3
+識別字　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：7
+格式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：UTF-8
+編碼代號　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：S_TEXT/UTF8
+編碼代號／描述　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：UTF-8 Plain Text
+時間長度　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：1秒 0毫秒
+編碼函式庫　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：Lavc srt
+語言　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：中文（台灣）　Chinese (Taiwan)
+預設　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：否
+強制　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：否
+
+文字＃4
+識別字　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：8
+格式　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：UTF-8
+編碼代號　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：S_TEXT/UTF8
+編碼代號／描述　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：UTF-8 Plain Text
+時間長度　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：1秒 0毫秒
+編碼函式庫　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：Lavc srt
+語言　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：斯華希里語　Swahili
+預設　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：否
+強制　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　：否
+
+

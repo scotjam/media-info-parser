@@ -1,0 +1,131 @@
+Generale
+Nume complet                             : sample.mkv
+Format                                   : Matroska
+Versiune format                          : Version 4
+Dimensiunea fișierului                   : 96,6 KiB
+Durată                                   : 2 s 23 ms
+Rată de biți generală                    : 391 kb/s
+Frecvență cadre                          : 24,000 FPS
+Aplicație de scriere                     : Lavf
+Bibliotecă de scriere                    : Lavf
+ErrorDetectionType                       : Per level 1
+
+Video
+ID                                       : 1
+Format                                   : AVC
+Format/Informații                        : Advanced Video Codec
+Profil format                            : High 4:4:4 Predictive@L1.3
+Setări format                            : 1 Ref Frames
+Setări format, CABAC                     : Nu
+Setări format, Cadre de referință        : 1 cadru
+ID codec                                 : V_MPEG4/ISO/AVC
+Durată                                   : 2 s 0 ms
+Lățime                                   : 320 de pixeli
+Înălțime                                 : 240 de pixeli
+Raport imagine                           : 4:3
+Mod frecvență cadre                      : Constantă
+Frecvență cadre                          : 24,000 FPS
+Subeșantionare cromatică                 : 4:4:4
+Adâncime de biți                         : 8 de biți
+Tip de scanare                           : Progresiv
+Bibliotecă de scriere                    : x264 core 165 r3223 0480cb0
+Setări codare                            : cabac=0 / ref=1 / deblock=0:0:0 / analyse=0:0 / me=dia / subme=0 / psy=1 / psy_rd=1.00:0.00 / mixed_ref=0 / me_range=16 / chroma_me=1 / trellis=0 / 8x8dct=0 / cqm=0 / deadzone=21,11 / fast_pskip=1 / chroma_qp_offset=6 / threads=7 / lookahead_threads=1 / sliced_threads=0 / nr=0 / decimate=1 / interlaced=0 / bluray_compat=0 / constrained_intra=0 / bframes=0 / weightp=0 / keyint=250 / keyint_min=24 / scenecut=0 / intra_refresh=0 / rc=crf / mbtree=0 / crf=23.0 / qcomp=0.60 / qpmin=0 / qpmax=69 / qpstep=4 / ip_ratio=1.40 / aq=0
+Implicit                                 : Nu
+Forțat                                   : Nu
+Interval de culoare                      : Limited
+
+Audio #1
+ID                                       : 2
+Format                                   : AAC LC
+Format/Informații                        : Advanced Audio Codec Low Complexity
+ID codec                                 : A_AAC-2
+Durată                                   : 2 s 23 ms
+Canal(e)                                 : 1 canal
+Dispunere canale                         : M
+Frecvență de eșantionare                 : 44,1 kHz
+Frecvență cadre                          : 43,066 FPS (1024 SPF)
+Mod de compresie                         : Cu pierderi
+Titlu                                    : Main
+Bibliotecă de scriere                    : Lavc aac
+Limbă                                    : Engleză
+Implicit                                 : Da
+Forțat                                   : Nu
+
+Audio #2
+ID                                       : 3
+Format                                   : AAC LC
+Format/Informații                        : Advanced Audio Codec Low Complexity
+ID codec                                 : A_AAC-2
+Durată                                   : 2 s 23 ms
+Canal(e)                                 : 1 canal
+Dispunere canale                         : M
+Frecvență de eșantionare                 : 44,1 kHz
+Frecvență cadre                          : 43,066 FPS (1024 SPF)
+Mod de compresie                         : Cu pierderi
+Bibliotecă de scriere                    : Lavc aac
+Limbă                                    : Portugheză (BR)
+Implicit                                 : Nu
+Forțat                                   : Nu
+
+Audio #3
+ID                                       : 4
+Format                                   : AAC LC
+Format/Informații                        : Advanced Audio Codec Low Complexity
+ID codec                                 : A_AAC-2
+Durată                                   : 2 s 23 ms
+Canal(e)                                 : 1 canal
+Dispunere canale                         : M
+Frecvență de eșantionare                 : 44,1 kHz
+Frecvență cadre                          : 43,066 FPS (1024 SPF)
+Mod de compresie                         : Cu pierderi
+Titlu                                    : Commentary
+Bibliotecă de scriere                    : Lavc aac
+Limbă                                    : Spaniolă (America Latină)
+Implicit                                 : Nu
+Forțat                                   : Nu
+
+Text #1
+ID                                       : 5
+Format                                   : UTF-8
+ID codec                                 : S_TEXT/UTF8
+ID codec/Informații                      : UTF-8 Plain Text
+Durată                                   : 1 s 0 ms
+Bibliotecă de scriere                    : Lavc srt
+Limbă                                    : Franceză
+Implicit                                 : Nu
+Forțat                                   : Da
+
+Text #2
+ID                                       : 6
+Format                                   : UTF-8
+ID codec                                 : S_TEXT/UTF8
+ID codec/Informații                      : UTF-8 Plain Text
+Durată                                   : 1 s 0 ms
+Bibliotecă de scriere                    : Lavc srt
+Limbă                                    : Neerlandeză (BE)
+Implicit                                 : Nu
+Forțat                                   : Nu
+
+Text #3
+ID                                       : 7
+Format                                   : UTF-8
+ID codec                                 : S_TEXT/UTF8
+ID codec/Informații                      : UTF-8 Plain Text
+Durată                                   : 1 s 0 ms
+Bibliotecă de scriere                    : Lavc srt
+Limbă                                    : Chineză (Taiwan)
+Implicit                                 : Nu
+Forțat                                   : Nu
+
+Text #4
+ID                                       : 8
+Format                                   : UTF-8
+ID codec                                 : S_TEXT/UTF8
+ID codec/Informații                      : UTF-8 Plain Text
+Durată                                   : 1 s 0 ms
+Bibliotecă de scriere                    : Lavc srt
+Limbă                                    : Swahili
+Implicit                                 : Nu
+Forțat                                   : Nu
+
+

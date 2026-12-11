@@ -1,0 +1,540 @@
+General
+Complete name                            : many.mkv
+Format                                   : Matroska
+Format version                           : Version 4
+File size                                : 423 KiB
+Duration                                 : 40 s 23 ms
+Overall bit rate                         : 86.6 kb/s
+Frame rate                               : 1.000 FPS
+Writing application                      : Lavf
+Writing library                          : Lavf
+ErrorDetectionType                       : Per level 1
+
+Video
+ID                                       : 1
+Format                                   : AVC
+Format/Info                              : Advanced Video Codec
+Format profile                           : High 4:4:4 Predictive@L1
+Format settings                          : 1 Ref Frames
+Format settings, CABAC                   : No
+Format settings, Reference frames        : 1 frame
+Codec ID                                 : V_MPEG4/ISO/AVC
+Duration                                 : 40 s 0 ms
+Width                                    : 64 pixels
+Height                                   : 64 pixels
+Display aspect ratio                     : 1.000
+Frame rate mode                          : Constant
+Frame rate                               : 1.000 FPS
+Chroma subsampling                       : 4:4:4
+Bit depth                                : 8 bits
+Scan type                                : Progressive
+Writing library                          : x264 core 165 r3223 0480cb0
+Encoding settings                        : cabac=0 / ref=1 / deblock=0:0:0 / analyse=0:0 / me=dia / subme=0 / psy=1 / psy_rd=1.00:0.00 / mixed_ref=0 / me_range=16 / chroma_me=1 / trellis=0 / 8x8dct=0 / cqm=0 / deadzone=21,11 / fast_pskip=1 / chroma_qp_offset=6 / threads=2 / lookahead_threads=1 / sliced_threads=0 / nr=0 / decimate=1 / interlaced=0 / bluray_compat=0 / constrained_intra=0 / bframes=0 / weightp=0 / keyint=250 / keyint_min=1 / scenecut=0 / intra_refresh=0 / rc=crf / mbtree=0 / crf=23.0 / qcomp=0.60 / qpmin=0 / qpmax=69 / qpstep=4 / ip_ratio=1.40 / aq=0
+Language                                 : English
+Default                                  : No
+Forced                                   : No
+Color range                              : Limited
+
+Audio
+ID                                       : 2
+Format                                   : AAC LC
+Format/Info                              : Advanced Audio Codec Low Complexity
+Format settings                          : PNS / PNS
+Codec ID                                 : A_AAC-2
+Duration                                 : 40 s 23 ms
+Channel(s)                               : 1 channel
+Channel layout                           : M
+Sampling rate                            : 44.1 kHz
+Frame rate                               : 43.066 FPS (1024 SPF)
+Compression mode                         : Lossy
+Writing library                          : Lavc aac
+Language                                 : English
+Default                                  : No
+Forced                                   : No
+
+Text #1
+ID                                       : 3
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Title                                    : English (Forced)
+Writing library                          : Lavc srt
+Language                                 : English
+Default                                  : Yes
+Forced                                   : Yes
+
+Text #2
+ID                                       : 4
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : English
+Default                                  : No
+Forced                                   : No
+
+Text #3
+ID                                       : 5
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Title                                    : English (SDH)
+Writing library                          : Lavc srt
+Language                                 : English
+Default                                  : No
+Forced                                   : No
+
+Text #4
+ID                                       : 6
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Arabic
+Default                                  : No
+Forced                                   : No
+
+Text #5
+ID                                       : 7
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Bulgarian
+Default                                  : No
+Forced                                   : No
+
+Text #6
+ID                                       : 8
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Chinese
+Default                                  : No
+Forced                                   : No
+
+Text #7
+ID                                       : 9
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Chinese
+Default                                  : No
+Forced                                   : No
+
+Text #8
+ID                                       : 10
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Chinese
+Default                                  : No
+Forced                                   : No
+
+Text #9
+ID                                       : 11
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Czech
+Default                                  : No
+Forced                                   : No
+
+Text #10
+ID                                       : 12
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Danish
+Default                                  : No
+Forced                                   : No
+
+Text #11
+ID                                       : 13
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Dutch
+Default                                  : No
+Forced                                   : No
+
+Text #12
+ID                                       : 14
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Estonian
+Default                                  : No
+Forced                                   : No
+
+Text #13
+ID                                       : 15
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Finnish
+Default                                  : No
+Forced                                   : No
+
+Text #14
+ID                                       : 16
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Title                                    : French (Canada)
+Writing library                          : Lavc srt
+Language                                 : French
+Default                                  : No
+Forced                                   : No
+
+Text #15
+ID                                       : 17
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Title                                    : French (France)
+Writing library                          : Lavc srt
+Language                                 : French
+Default                                  : No
+Forced                                   : No
+
+Text #16
+ID                                       : 18
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : German
+Default                                  : No
+Forced                                   : No
+
+Text #17
+ID                                       : 19
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Greek
+Default                                  : No
+Forced                                   : No
+
+Text #18
+ID                                       : 20
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Hebrew
+Default                                  : No
+Forced                                   : No
+
+Text #19
+ID                                       : 21
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Hindi
+Default                                  : No
+Forced                                   : No
+
+Text #20
+ID                                       : 22
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Hungarian
+Default                                  : No
+Forced                                   : No
+
+Text #21
+ID                                       : 23
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Indonesian
+Default                                  : No
+Forced                                   : No
+
+Text #22
+ID                                       : 24
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Italian
+Default                                  : No
+Forced                                   : No
+
+Text #23
+ID                                       : 25
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Japanese
+Default                                  : No
+Forced                                   : No
+
+Text #24
+ID                                       : 26
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Korean
+Default                                  : No
+Forced                                   : No
+
+Text #25
+ID                                       : 27
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Latvian
+Default                                  : No
+Forced                                   : No
+
+Text #26
+ID                                       : 28
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Lithuanian
+Default                                  : No
+Forced                                   : No
+
+Text #27
+ID                                       : 29
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Malay
+Default                                  : No
+Forced                                   : No
+
+Text #28
+ID                                       : 30
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Norwegian
+Default                                  : No
+Forced                                   : No
+
+Text #29
+ID                                       : 31
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Polish
+Default                                  : No
+Forced                                   : No
+
+Text #30
+ID                                       : 32
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Portuguese
+Default                                  : No
+Forced                                   : No
+
+Text #31
+ID                                       : 33
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Title                                    : Portuguese (Brazil)
+Writing library                          : Lavc srt
+Language                                 : Portuguese
+Default                                  : No
+Forced                                   : No
+
+Text #32
+ID                                       : 34
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Russian
+Default                                  : No
+Forced                                   : No
+
+Text #33
+ID                                       : 35
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Slovak
+Default                                  : No
+Forced                                   : No
+
+Text #34
+ID                                       : 36
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Slovenian
+Default                                  : No
+Forced                                   : No
+
+Text #35
+ID                                       : 37
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Title                                    : Spanish (Latin America)
+Writing library                          : Lavc srt
+Language                                 : Spanish
+Default                                  : No
+Forced                                   : No
+
+Text #36
+ID                                       : 38
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Title                                    : Spanish (Spain)
+Writing library                          : Lavc srt
+Language                                 : Spanish
+Default                                  : No
+Forced                                   : No
+
+Text #37
+ID                                       : 39
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Swedish
+Default                                  : No
+Forced                                   : No
+
+Text #38
+ID                                       : 40
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Tamil
+Default                                  : No
+Forced                                   : No
+
+Text #39
+ID                                       : 41
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Telugu
+Default                                  : No
+Forced                                   : No
+
+Text #40
+ID                                       : 42
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Thai
+Default                                  : No
+Forced                                   : No
+
+Text #41
+ID                                       : 43
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Turkish
+Default                                  : No
+Forced                                   : No
+
+Text #42
+ID                                       : 44
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Ukrainian
+Default                                  : No
+Forced                                   : No
+
+Text #43
+ID                                       : 45
+Format                                   : UTF-8
+Codec ID                                 : S_TEXT/UTF8
+Codec ID/Info                            : UTF-8 Plain Text
+Duration                                 : 1 s 0 ms
+Writing library                          : Lavc srt
+Language                                 : Vietnamese
+Default                                  : No
+Forced                                   : No
+
+Menu
+00:00:00.000                             : Chapter 01
+00:00:36.384                             : Chapter 02
+
+ReportBy                                 : MediaInfoLib - v26.05
+

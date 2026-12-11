@@ -1,0 +1,207 @@
+Disc Title:     Example Disc
+Disc Label:     EXAMPLE_DISC
+Disc Size:      46,123,456,789 bytes
+Protection:     AACS
+Extras:         BD-Java
+BDInfo:         0.7.5.5
+
+Notes:          
+
+BDINFO HOME:
+  Cinema Squid (old)
+    http://www.cinemasquid.com/blu-ray/tools/bdinfo
+  UniqProject GitHub (new)
+   https://github.com/UniqProject/BDInfo
+
+INCLUDES FORUMS REPORT FOR:
+  AVS Forum Blu-ray Audio and Video Specifications Thread
+    http://www.avsforum.com/avs-vb/showthread.php?t=1155731
+
+
+********************
+PLAYLIST: 00800.MPLS
+********************
+
+<--- BEGIN FORUMS PASTE --->
+[code]
+                                                                                                                  Total        Video
+Title                                                           Codec   Length  Movie Size      Disc Size         Bitrate      Bitrate      Main Audio Track                          Secondary Audio Track
+-----                                                           ------  ------- --------------  ----------------  -----------  -----------  ------------------                        ---------------------
+00800.MPLS                                                      AVC     2:03:08 38,123,456,789  46,123,456,789    41.27 Mbps   33.00 Mbps   English DTS-HD Master 5.1 4214Kbps        
+[/code]
+
+[code]
+
+DISC INFO:
+
+Disc Title:     Example Disc
+Disc Label:     EXAMPLE_DISC
+Disc Size:      46,123,456,789 bytes
+Protection:     AACS
+Extras:         BD-Java
+BDInfo:         0.7.5.5
+
+PLAYLIST REPORT:
+
+Name:                   00800.MPLS
+Length:                 2:03:08.381 (h:m:s.ms)
+Size:                   38,123,456,789 bytes
+Total Bitrate:          41.27 Mbps
+
+(*) Indicates included stream hidden by this playlist.
+
+VIDEO:
+
+Codec                   Bitrate             Description     
+---------------         -------------       -----------     
+MPEG-4 AVC Video        33000 kbps          1080p / 23.976 fps / 16:9 / High Profile 4.1
+
+AUDIO:
+
+Codec                           Language        Bitrate         Description     
+---------------                 -------------   -------------   -----------     
+DTS-HD Master Audio             English          4214 kbps      5.1 / 48 kHz / 4214 kbps / 24-bit (DTS Core: 5.1 / 48 kHz / 1509 kbps / 24-bit)
+Dolby Digital Audio             French            640 kbps      5.1 / 48 kHz / 640 kbps / DN -4dB
+Dolby Digital Audio             Norwegian Bokmål  448 kbps      5.1 / 48 kHz / 448 kbps
+* Dolby Digital Audio           English           192 kbps      2.0 / 48 kHz / 192 kbps / DN -4dB / Dolby Surround
+
+SUBTITLES:
+
+Codec                           Language        Bitrate         Description     
+---------------                 -------------   -------------   -----------     
+Presentation Graphics           English         33.37 kbps                      
+Presentation Graphics           Portuguese      28.11 kbps                      
+Presentation Graphics           Norwegian Nynorsk25.02 kbps                      
+Presentation Graphics           Raeto-Romance   20.50 kbps                      
+* Presentation Graphics         qaa              0.12 kbps                      
+
+TEXT:
+
+Codec                           Language        Bitrate         Description     
+---------------                 -------------   -------------   -----------     
+Text Subtitles                  Swahili          0.30 kbps                      
+
+FILES:
+
+Name            Time In         Length          Size            Total Bitrate   
+--------------- -------------   -------------   -------------   -------------   
+00000.M2TS      0:00:00.000     2:03:08.381     38,123,456,789    41,272 kbps
+
+CHAPTERS:
+
+Number          Time In         Length          Avg Video Rate  
+1               0:00:00.000     0:05:12.000     31,234 kbps     
+
+STREAM DIAGNOSTICS:
+
+File            PID             Type            Codec                   Language                
+00000.M2TS      4113 (0x1011)   0x1B            AVC                                             
+
+[/code]
+
+<---- END FORUMS PASTE ---->
+
+QUICK SUMMARY:
+
+Disc Title:     Example Disc
+Disc Label:     EXAMPLE_DISC
+Disc Size:      46,123,456,789 bytes
+Protection:     AACS
+Playlist:       00800.MPLS
+Size:           38,123,456,789 bytes
+Length:         2:03:08.381
+Total Bitrate:  41.27 Mbps
+Video:          MPEG-4 AVC Video / 33000 kbps / 1080p / 23.976 fps / 16:9 / High Profile 4.1
+Audio:          English / DTS-HD Master Audio / 5.1 / 48 kHz / 4214 kbps / 24-bit (DTS Core: 5.1 / 48 kHz / 1509 kbps / 24-bit)
+Audio:          French / Dolby Digital Audio / 5.1 / 48 kHz / 640 kbps / DN -4dB
+Audio:          Norwegian Bokmål / Dolby Digital Audio / 5.1 / 48 kHz / 448 kbps
+* Audio:        English / Dolby Digital Audio / 2.0 / 48 kHz / 192 kbps / DN -4dB / Dolby Surround
+Subtitle:       English / 33.37 kbps
+Subtitle:       Portuguese / 28.11 kbps
+Subtitle:       Norwegian Nynorsk / 25.02 kbps
+Subtitle:       Raeto-Romance / 20.50 kbps
+* Subtitle:     qaa / 0.12 kbps
+
+
+********************
+PLAYLIST: 00801.MPLS
+********************
+
+<--- BEGIN FORUMS PASTE --->
+[code]
+                                                                                                                  Total        Video
+Title                                                           Codec   Length  Movie Size      Disc Size         Bitrate      Bitrate      Main Audio Track                          Secondary Audio Track
+-----                                                           ------  ------- --------------  ----------------  -----------  -----------  ------------------                        ---------------------
+00801.MPLS                                                      AVC     0:12:00 2,123,456,789   46,123,456,789    23.59 Mbps   33.00 Mbps   English DTS-HD Master 5.1 4214Kbps        
+[/code]
+
+[code]
+
+DISC INFO:
+
+Disc Title:     Example Disc
+Disc Label:     EXAMPLE_DISC
+Disc Size:      46,123,456,789 bytes
+Protection:     AACS
+Extras:         BD-Java
+BDInfo:         0.7.5.5
+
+PLAYLIST REPORT:
+
+Name:                   00801.MPLS
+Length:                 0:12:00.000 (h:m:s.ms)
+Size:                   2,123,456,789 bytes
+Total Bitrate:          23.59 Mbps
+
+VIDEO:
+
+Codec                   Bitrate             Description     
+---------------         -------------       -----------     
+MPEG-H HEVC Video       20000 kbps          2160p / 23.976 fps / 16:9 / Main 10 @ Level 5.1 @ High / 10 bits / HDR10 / BT.2020
+
+AUDIO:
+
+Codec                           Language        Bitrate         Description     
+---------------                 -------------   -------------   -----------     
+Dolby TrueHD/Atmos Audio        German           4512 kbps      7.1 / 48 kHz / 4512 kbps / 24-bit (AC3 Embedded: 5.1 / 48 kHz / 640 kbps)
+
+SUBTITLES:
+
+Codec                           Language        Bitrate         Description     
+---------------                 -------------   -------------   -----------     
+Presentation Graphics           German          30.00 kbps                      
+
+FILES:
+
+Name            Time In         Length          Size            Total Bitrate   
+--------------- -------------   -------------   -------------   -------------   
+00000.M2TS      0:00:00.000     0:12:00.000     2,123,456,789     41,272 kbps
+
+CHAPTERS:
+
+Number          Time In         Length          Avg Video Rate  
+1               0:00:00.000     0:05:12.000     31,234 kbps     
+
+STREAM DIAGNOSTICS:
+
+File            PID             Type            Codec                   Language                
+00000.M2TS      4113 (0x1011)   0x1B            AVC                                             
+
+[/code]
+
+<---- END FORUMS PASTE ---->
+
+QUICK SUMMARY:
+
+Disc Title:     Example Disc
+Disc Label:     EXAMPLE_DISC
+Disc Size:      46,123,456,789 bytes
+Protection:     AACS
+Playlist:       00801.MPLS
+Size:           2,123,456,789 bytes
+Length:         0:12:00.000
+Total Bitrate:  23.59 Mbps
+Video:          MPEG-H HEVC Video / 20000 kbps / 2160p / 23.976 fps / 16:9 / Main 10 @ Level 5.1 @ High / 10 bits / HDR10 / BT.2020
+Audio:          German / Dolby TrueHD/Atmos Audio / 7.1 / 48 kHz / 4512 kbps / 24-bit (AC3 Embedded: 5.1 / 48 kHz / 640 kbps)
+Subtitle:       German / 30.00 kbps
+

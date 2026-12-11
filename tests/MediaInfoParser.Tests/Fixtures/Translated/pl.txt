@@ -1,0 +1,131 @@
+Ogólne
+Pełna ścieżka                           : sample.mkv
+Format                                  : Matroska
+Wersja formatu                          : Version 4
+Rozmiar pliku                           : 96,6 KiB
+Czas trwania                            : 2 s 23 ms
+Całkowita przepływność bitów            : 391 kb/s
+Szybkość wyświetlania klatek            : 24,000 kl/s
+Aplikacja zapisująca                    : Lavf
+Biblioteka zapisująca                   : Lavf
+ErrorDetectionType                      : Per level 1
+
+Wideo
+ID                                      : 1
+Format                                  : AVC
+Format/Informacja                       : Advanced Video Codec
+Profil formatu                          : High 4:4:4 Predictive@L1.3
+Ustawienia formatu                      : 1 Ref Frames
+Ustawienia formatu, CABAC               : Nie
+Ustawienia formatu, klatki odniesienia  : 1 klatka
+ID kodeka                               : V_MPEG4/ISO/AVC
+Czas trwania                            : 2 s 0 ms
+Szerokość                               : 320 pikseli
+Wysokość                                : 240 pikseli
+Proporcje obrazu                        : 4:3
+Tryb wyświetlania klatek                : Stały
+Szybkość wyświetlania klatek            : 24,000 kl/s
+Podpróbkowanie chrominancji             : 4:4:4
+Głębia bitowa                           : 8 bitów
+Rodzaj skanu                            : Progresywny
+Biblioteka zapisująca                   : x264 core 165 r3223 0480cb0
+Ustawienia kodowania                    : cabac=0 / ref=1 / deblock=0:0:0 / analyse=0:0 / me=dia / subme=0 / psy=1 / psy_rd=1.00:0.00 / mixed_ref=0 / me_range=16 / chroma_me=1 / trellis=0 / 8x8dct=0 / cqm=0 / deadzone=21,11 / fast_pskip=1 / chroma_qp_offset=6 / threads=7 / lookahead_threads=1 / sliced_threads=0 / nr=0 / decimate=1 / interlaced=0 / bluray_compat=0 / constrained_intra=0 / bframes=0 / weightp=0 / keyint=250 / keyint_min=24 / scenecut=0 / intra_refresh=0 / rc=crf / mbtree=0 / crf=23.0 / qcomp=0.60 / qpmin=0 / qpmax=69 / qpstep=4 / ip_ratio=1.40 / aq=0
+Domyślny                                : Nie
+Wymuszony                               : Nie
+Zakres kolorów                          : Limited
+
+Audio #1
+ID                                      : 2
+Format                                  : AAC LC
+Format/Informacja                       : Advanced Audio Codec Low Complexity
+ID kodeka                               : A_AAC-2
+Czas trwania                            : 2 s 23 ms
+Kanały                                  : 1 kanał
+Układ kanałów                           : M
+Częstotliwość próbkowania               : 44,1 kHz
+Szybkość wyświetlania klatek            : 43,066 kl/s (1024 SPF)
+Tryb kompresji                          : Stratna
+Tytuł                                   : Main
+Biblioteka zapisująca                   : Lavc aac
+Język                                   : Angielski
+Domyślny                                : Tak
+Wymuszony                               : Nie
+
+Audio #2
+ID                                      : 3
+Format                                  : AAC LC
+Format/Informacja                       : Advanced Audio Codec Low Complexity
+ID kodeka                               : A_AAC-2
+Czas trwania                            : 2 s 23 ms
+Kanały                                  : 1 kanał
+Układ kanałów                           : M
+Częstotliwość próbkowania               : 44,1 kHz
+Szybkość wyświetlania klatek            : 43,066 kl/s (1024 SPF)
+Tryb kompresji                          : Stratna
+Biblioteka zapisująca                   : Lavc aac
+Język                                   : Portugalski (BR)
+Domyślny                                : Nie
+Wymuszony                               : Nie
+
+Audio #3
+ID                                      : 4
+Format                                  : AAC LC
+Format/Informacja                       : Advanced Audio Codec Low Complexity
+ID kodeka                               : A_AAC-2
+Czas trwania                            : 2 s 23 ms
+Kanały                                  : 1 kanał
+Układ kanałów                           : M
+Częstotliwość próbkowania               : 44,1 kHz
+Szybkość wyświetlania klatek            : 43,066 kl/s (1024 SPF)
+Tryb kompresji                          : Stratna
+Tytuł                                   : Commentary
+Biblioteka zapisująca                   : Lavc aac
+Język                                   : Hiszpański (Ameryka Łacińska)
+Domyślny                                : Nie
+Wymuszony                               : Nie
+
+Tekst #1
+ID                                      : 5
+Format                                  : UTF-8
+ID kodeka                               : S_TEXT/UTF8
+ID kodeka/Informacja                    : UTF-8 Plain Text
+Czas trwania                            : 1 s 0 ms
+Biblioteka zapisująca                   : Lavc srt
+Język                                   : Francuski
+Domyślny                                : Nie
+Wymuszony                               : Tak
+
+Tekst #2
+ID                                      : 6
+Format                                  : UTF-8
+ID kodeka                               : S_TEXT/UTF8
+ID kodeka/Informacja                    : UTF-8 Plain Text
+Czas trwania                            : 1 s 0 ms
+Biblioteka zapisująca                   : Lavc srt
+Język                                   : Holenderski (BE)
+Domyślny                                : Nie
+Wymuszony                               : Nie
+
+Tekst #3
+ID                                      : 7
+Format                                  : UTF-8
+ID kodeka                               : S_TEXT/UTF8
+ID kodeka/Informacja                    : UTF-8 Plain Text
+Czas trwania                            : 1 s 0 ms
+Biblioteka zapisująca                   : Lavc srt
+Język                                   : Chiński (Tajwan)
+Domyślny                                : Nie
+Wymuszony                               : Nie
+
+Tekst #4
+ID                                      : 8
+Format                                  : UTF-8
+ID kodeka                               : S_TEXT/UTF8
+ID kodeka/Informacja                    : UTF-8 Plain Text
+Czas trwania                            : 1 s 0 ms
+Biblioteka zapisująca                   : Lavc srt
+Język                                   : Suahili
+Domyślny                                : Nie
+Wymuszony                               : Nie
+
+

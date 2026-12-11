@@ -1,0 +1,131 @@
+Hlavné parametre
+Celý názov a cesta                       : sample.mkv
+Formát                                   : Matroska
+Verzia formátu                           : Version 4
+Veľkosť súboru                           : 96,6 KiB
+Trvanie                                  : 2 sek. 23 ms
+Celkový dátový tok                       : 391 kb/s
+Frekvencia snímok                        : 24,000 snímky/sek.
+Použitý software                         : Lavf
+Kódovacia knižnica                       : Lavf
+ErrorDetectionType                       : Per level 1
+
+Video
+ID                                       : 1
+Formát                                   : AVC
+Formát/Info                              : Advanced Video Codec
+Profil formátu                           : High 4:4:4 Predictive@L1.3
+Nastavenia formátu                       : 1 Ref Frames
+Nastavenia formátu, CABAC                : Nie
+Nastavenia formátu, referenčné snímky    : 1 snímka
+Označenie kodeku                         : V_MPEG4/ISO/AVC
+Trvanie                                  : 2 sek. 0 ms
+Šírka                                    : 320 pixelov
+Výška                                    : 240 pixelov
+Pomer strán                              : 4:3
+Režim frekvencie snímok                  : Konštantný
+Frekvencia snímok                        : 24,000 snímky/sek.
+Podvzorkovanie farieb                    : 4:4:4
+Bitová hĺbka                             : 8 bitov
+Typ riadkovania                          : Progresívne
+Kódovacia knižnica                       : x264 core 165 r3223 0480cb0
+Nastavenie kodéru                        : cabac=0 / ref=1 / deblock=0:0:0 / analyse=0:0 / me=dia / subme=0 / psy=1 / psy_rd=1.00:0.00 / mixed_ref=0 / me_range=16 / chroma_me=1 / trellis=0 / 8x8dct=0 / cqm=0 / deadzone=21,11 / fast_pskip=1 / chroma_qp_offset=6 / threads=7 / lookahead_threads=1 / sliced_threads=0 / nr=0 / decimate=1 / interlaced=0 / bluray_compat=0 / constrained_intra=0 / bframes=0 / weightp=0 / keyint=250 / keyint_min=24 / scenecut=0 / intra_refresh=0 / rc=crf / mbtree=0 / crf=23.0 / qcomp=0.60 / qpmin=0 / qpmax=69 / qpstep=4 / ip_ratio=1.40 / aq=0
+Predvolený                               : Nie
+Vynútený                                 : Nie
+Rozsah farieb                            : Limited
+
+Audio #1
+ID                                       : 2
+Formát                                   : AAC LC
+Formát/Info                              : Advanced Audio Codec Low Complexity
+Označenie kodeku                         : A_AAC-2
+Trvanie                                  : 2 sek. 23 ms
+Kanál(y)                                 : 1 kanál
+Rozloženie kanálov                       : M
+Vzorkovacia frekvencia                   : 44,1 kHz
+Frekvencia snímok                        : 43,066 snímky/sek. (1024 SPF)
+Režim kompresie                          : Stratový
+Titul                                    : Main
+Kódovacia knižnica                       : Lavc aac
+Jazyk                                    : Anglicky
+Predvolený                               : Áno
+Vynútený                                 : Nie
+
+Audio #2
+ID                                       : 3
+Formát                                   : AAC LC
+Formát/Info                              : Advanced Audio Codec Low Complexity
+Označenie kodeku                         : A_AAC-2
+Trvanie                                  : 2 sek. 23 ms
+Kanál(y)                                 : 1 kanál
+Rozloženie kanálov                       : M
+Vzorkovacia frekvencia                   : 44,1 kHz
+Frekvencia snímok                        : 43,066 snímky/sek. (1024 SPF)
+Režim kompresie                          : Stratový
+Kódovacia knižnica                       : Lavc aac
+Jazyk                                    : Portugalsky (BR)
+Predvolený                               : Nie
+Vynútený                                 : Nie
+
+Audio #3
+ID                                       : 4
+Formát                                   : AAC LC
+Formát/Info                              : Advanced Audio Codec Low Complexity
+Označenie kodeku                         : A_AAC-2
+Trvanie                                  : 2 sek. 23 ms
+Kanál(y)                                 : 1 kanál
+Rozloženie kanálov                       : M
+Vzorkovacia frekvencia                   : 44,1 kHz
+Frekvencia snímok                        : 43,066 snímky/sek. (1024 SPF)
+Režim kompresie                          : Stratový
+Titul                                    : Commentary
+Kódovacia knižnica                       : Lavc aac
+Jazyk                                    : Španielsky (Latinská Amerika)
+Predvolený                               : Nie
+Vynútený                                 : Nie
+
+Text #1
+ID                                       : 5
+Formát                                   : UTF-8
+Označenie kodeku                         : S_TEXT/UTF8
+Označenie kodeku/Info                    : UTF-8 Plain Text
+Trvanie                                  : 1 sek. 0 ms
+Kódovacia knižnica                       : Lavc srt
+Jazyk                                    : Francúzsky
+Predvolený                               : Nie
+Vynútený                                 : Áno
+
+Text #2
+ID                                       : 6
+Formát                                   : UTF-8
+Označenie kodeku                         : S_TEXT/UTF8
+Označenie kodeku/Info                    : UTF-8 Plain Text
+Trvanie                                  : 1 sek. 0 ms
+Kódovacia knižnica                       : Lavc srt
+Jazyk                                    : Holandsky (BE)
+Predvolený                               : Nie
+Vynútený                                 : Nie
+
+Text #3
+ID                                       : 7
+Formát                                   : UTF-8
+Označenie kodeku                         : S_TEXT/UTF8
+Označenie kodeku/Info                    : UTF-8 Plain Text
+Trvanie                                  : 1 sek. 0 ms
+Kódovacia knižnica                       : Lavc srt
+Jazyk                                    : Čínsky (Taiwan)
+Predvolený                               : Nie
+Vynútený                                 : Nie
+
+Text #4
+ID                                       : 8
+Formát                                   : UTF-8
+Označenie kodeku                         : S_TEXT/UTF8
+Označenie kodeku/Info                    : UTF-8 Plain Text
+Trvanie                                  : 1 sek. 0 ms
+Kódovacia knižnica                       : Lavc srt
+Jazyk                                    : Svahilsky
+Predvolený                               : Nie
+Vynútený                                 : Nie
+
+

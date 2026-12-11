@@ -1,0 +1,131 @@
+Përgjithësi
+Emri i plotë                             : sample.mkv
+Formati                                  : Matroska
+Versioni i formatit                      : Version 4
+Masa e skedës                            : 96.6 KiB
+Kohëzgjatja                              : 2 s 23 ms
+Raporti i plotë i bitit                  : 391 kb/s
+Raporti i kuadrit                        : 24.000 FPS
+Aplikimi i shkrimit                      : Lavf
+Libraria e shkrimit                      : Lavf
+ErrorDetectionType                       : Per level 1
+
+Video
+ID                                       : 1
+Formati                                  : AVC
+Formati/Info                             : Advanced Video Codec
+Profili i formatit                       : High 4:4:4 Predictive@L1.3
+Vendosjet e formatit                     : 1 Ref Frames
+Vendosjet e formatit, CABAC              : Jo
+Vendosjet e formatit, RefFrames          : 1 kuadër
+ID i kodekut                             : V_MPEG4/ISO/AVC
+Kohëzgjatja                              : 2 s 0 ms
+Gjerësia                                 : 320 piksela
+Lartësia                                 : 240 piksela
+Raporti i aspektit në ekran              : 4:3
+Mënyra e raportit të kuadrit             : Konstant
+Raporti i kuadrit                        : 24.000 FPS
+Nënshëmbëllimi i kromës                  : 4:4:4
+Thellësia e bitit                        : 8 bit
+Lloji i skanimit                         : Progresiv
+Libraria e shkrimit                      : x264 core 165 r3223 0480cb0
+Vendosjet e kodimit                      : cabac=0 / ref=1 / deblock=0:0:0 / analyse=0:0 / me=dia / subme=0 / psy=1 / psy_rd=1.00:0.00 / mixed_ref=0 / me_range=16 / chroma_me=1 / trellis=0 / 8x8dct=0 / cqm=0 / deadzone=21,11 / fast_pskip=1 / chroma_qp_offset=6 / threads=7 / lookahead_threads=1 / sliced_threads=0 / nr=0 / decimate=1 / interlaced=0 / bluray_compat=0 / constrained_intra=0 / bframes=0 / weightp=0 / keyint=250 / keyint_min=24 / scenecut=0 / intra_refresh=0 / rc=crf / mbtree=0 / crf=23.0 / qcomp=0.60 / qpmin=0 / qpmax=69 / qpstep=4 / ip_ratio=1.40 / aq=0
+Parazgjedhur                             : Jo
+E detyruar                               : Jo
+Diapazoni i ngjyrës                      : Limited
+
+Audio #1
+ID                                       : 2
+Formati                                  : AAC LC
+Formati/Info                             : Advanced Audio Codec Low Complexity
+ID i kodekut                             : A_AAC-2
+Kohëzgjatja                              : 2 s 23 ms
+Kanale                                   : 1 kanal
+Skema e kanaleve                         : M
+Raporti i shëmbëllimit                   : 44.1 kHz
+Raporti i kuadrit                        : 43.066 FPS (1024 SPF)
+Mënyra e kompresimit                     : Me humbje
+Titulli                                  : Main
+Libraria e shkrimit                      : Lavc aac
+Gjuha                                    : Anglisht
+Parazgjedhur                             : Po
+E detyruar                               : Jo
+
+Audio #2
+ID                                       : 3
+Formati                                  : AAC LC
+Formati/Info                             : Advanced Audio Codec Low Complexity
+ID i kodekut                             : A_AAC-2
+Kohëzgjatja                              : 2 s 23 ms
+Kanale                                   : 1 kanal
+Skema e kanaleve                         : M
+Raporti i shëmbëllimit                   : 44.1 kHz
+Raporti i kuadrit                        : 43.066 FPS (1024 SPF)
+Mënyra e kompresimit                     : Me humbje
+Libraria e shkrimit                      : Lavc aac
+Gjuha                                    : Portugalisht (BR)
+Parazgjedhur                             : Jo
+E detyruar                               : Jo
+
+Audio #3
+ID                                       : 4
+Formati                                  : AAC LC
+Formati/Info                             : Advanced Audio Codec Low Complexity
+ID i kodekut                             : A_AAC-2
+Kohëzgjatja                              : 2 s 23 ms
+Kanale                                   : 1 kanal
+Skema e kanaleve                         : M
+Raporti i shëmbëllimit                   : 44.1 kHz
+Raporti i kuadrit                        : 43.066 FPS (1024 SPF)
+Mënyra e kompresimit                     : Me humbje
+Titulli                                  : Commentary
+Libraria e shkrimit                      : Lavc aac
+Gjuha                                    : Spanjisht (Amerika Latine)
+Parazgjedhur                             : Jo
+E detyruar                               : Jo
+
+Tekst #1
+ID                                       : 5
+Formati                                  : UTF-8
+ID i kodekut                             : S_TEXT/UTF8
+ID i kodekut/Info                        : UTF-8 Plain Text
+Kohëzgjatja                              : 1 s 0 ms
+Libraria e shkrimit                      : Lavc srt
+Gjuha                                    : Frëngjisht
+Parazgjedhur                             : Jo
+E detyruar                               : Po
+
+Tekst #2
+ID                                       : 6
+Formati                                  : UTF-8
+ID i kodekut                             : S_TEXT/UTF8
+ID i kodekut/Info                        : UTF-8 Plain Text
+Kohëzgjatja                              : 1 s 0 ms
+Libraria e shkrimit                      : Lavc srt
+Gjuha                                    : Holandisht (BE)
+Parazgjedhur                             : Jo
+E detyruar                               : Jo
+
+Tekst #3
+ID                                       : 7
+Formati                                  : UTF-8
+ID i kodekut                             : S_TEXT/UTF8
+ID i kodekut/Info                        : UTF-8 Plain Text
+Kohëzgjatja                              : 1 s 0 ms
+Libraria e shkrimit                      : Lavc srt
+Gjuha                                    : Kinezisht (Tajvan)
+Parazgjedhur                             : Jo
+E detyruar                               : Jo
+
+Tekst #4
+ID                                       : 8
+Formati                                  : UTF-8
+ID i kodekut                             : S_TEXT/UTF8
+ID i kodekut/Info                        : UTF-8 Plain Text
+Kohëzgjatja                              : 1 s 0 ms
+Libraria e shkrimit                      : Lavc srt
+Gjuha                                    : Suahilisht
+Parazgjedhur                             : Jo
+E detyruar                               : Jo
+
+
